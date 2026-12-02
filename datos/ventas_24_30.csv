@@ -1,0 +1,1121 @@
+id_venta,fecha,hora,cajero,producto,cantidad,precio_unitario,medio_pago,estado
+V-03530,2026-11-24,06:05,Paula,Croissant,2,4500,efectivo,completada
+V-03531,24/11/2026,06:07,Paula,Café con leche,1,3500,efectivo,completada
+V-03532,2026-11-24,06:15,Paula, Buñuelo,2,2500,datáfono,completada
+V-03533,24/11/2026,06:18,Paula,Pastel de pollo,2,4.500,efectivo,completada
+V-03534,24/11/2026,06:18,Paula,PORCIÓN DE TORTA,1,7000,efectivo,completada
+V-03535,2026-11-24,06:20,Paula,Pan de bono,2,2500,efectivo,completada
+V-03536,24/11/2026,06:22,Paula,Pan aliñado,1,$1.500,datáfono,completada
+V-03537,2026-11-24,06:26,Paula,Pan aliñado,1,1500,efectivo,completada
+V-03538,24-nov-2026,06:26,Paula,PAN DE SAL,4,500,datáfono,completada
+V-03539,24/11/2026,06:34,Paula,Pan de sal,10,500,datáfono,completada
+V-03540,24/11/2026,06:44,Paula,Café con leche,2,3500,,completada
+V-03541,24/11/2026,06:49,Paula,Croissant,3,4.500,efectivo,completada
+V-03542,24/11/2026,06:50,Paula,Almojábana,2,2500,datáfono,completada
+V-03543,2026-11-24,06:54,Paula,porción de torta,1,7000,datáfono,completada
+V-03544,24/11/2026,06:59,Paula,Pan alinado,2,1500,efectivo,completada
+V-03545,24/11/2026,07:03,Paula,Pastel de pollo,1,"4,500.00",,completada
+V-03546,2026-11-24,07:12,Paula,Buñuelo,2,2.500,efectivo,completada
+V-03547,24/11/2026,07:13,Paula,PAN DE SAL,2,500,datáfono,completada
+V-03548,2026-11-24,07:34,Paula,Porción de torta,2,"7.000,00",datáfono,completada
+V-03549,2026-11-24,07:42,Paula,Buñuelo,2,$2.500,efectivo,completada
+V-03550,24/11/2026,07:43,Paula,Pan de bono,4,2.500,efectivo,completada
+V-03551,24-nov-2026,07:47,Paula,Arepa de choclo,1,5.000,datáfono,devuelta
+V-03552,2026-11-24,07:53,Paula,Pandebono,4,"2.500,00",efectivo,completada
+V-03553,24/11/2026,08:03,Paula,Café con leche,3,$ 3500,datáfono,completada
+V-03554,2026-11-24,08:08,Paula,Pan de sal,4,$500,datáfono,completada
+V-03555,24/11/2026,08:15,Paula,PORCIÓN DE TORTA,2,"7.000,00",datáfono,completada
+V-03556,24/11/2026,08:18,Paula,Pan de sal,6,500.00,efectivo,completada
+V-03557,2026-11-24,08:35,Paula,Pan de bono,6,2500,datáfono,completada
+V-03558,2026-11-24,08:40,Paula,Pastel de pollo,2,$4.500,efectivo,completada
+V-03559,24/11/2026,08:40,Paula,Bunuelo,1,2.500,efectivo,completada
+V-03560,24/11/2026,08:52,Paula,PORCIÓN DE TORTA,1,7000,efectivo,completada
+V-03561,24-nov-2026,09:02,Paula,PAN DE SAL,6,500,efectivo,completada
+V-03562,24/11/2026,09:02,Paula,Porción de torta,1,7000,efectivo,completada
+V-03563,2026-11-24,09:14,Paula,Arepa de choclo,1,5.000,datáfono,completada
+V-03564,24/11/2026,09:22,Paula,Porción de torta,1,"7.000,00",efectivo,completada
+V-03565,24/11/2026,09:23,Paula,almojábana,1,"2.500,00",efectivo,completada
+V-03566,2026-11-24,09:27,Paula,AREPA DE CHOCLO,1,5.000,datáfono,completada
+V-03567,2026-11-24,09:32,Paula,PAN DE BONO,1,$2.500,datáfono,completada
+V-03568,24-nov-2026,09:39,Paula,Café con leche,2,3500,efectivo,completada
+V-03569,24/11/2026,09:42,Paula,Pan de sal,6,$500,datáfono,completada
+V-03570,24/11/2026,09:55,Paula,Arepa de choclo,1,5000,datáfono,completada
+V-03571,2026-11-24,09:55,Paula,Croissant,3,4500,efectivo,completada
+V-03572,2026-11-24,10:16,Paula,Pandebono,2,2500,datáfono,completada
+V-03573,2026-11-24,10:22,Paula,Tinto ,1,2000,,completada
+V-03574,24/11/2026,10:25,Paula,Pan aliñado,2,1500,efectivo,completada
+V-03575,2026-11-24,10:27,Paula,Arepa de choclo,1,5000,datáfono,completada
+V-03576,24-nov-2026,10:40,Paula,Pan de bono,1,2500,datáfono,completada
+V-03577,2026-11-24,10:46,Paula,Arepa de choclo,1,5.000,efectivo,completada
+V-03578,2026-11-24,11:06,Paula,Café con leche,1,3500,efectivo,completada
+V-03579,24/11/2026,11:13,Paula,Almojábana,1,2500,datáfono,completada
+V-03580,24/11/2026,11:14,Paula,AREPA DE CHOCLO,1,5000,efectivo,completada
+V-03581,2026-11-24,11:15,Paula,Buñuelo,2,2500,datáfono,completada
+V-03582,24/11/2026,11:18,Paula,BUÑUELO,2,$2.500,efectivo,completada
+V-03583,2026-11-24,11:19,Paula,Pastel de pollo,1,4500,efectivo,completada
+V-03584,24/11/2026,11:26,Paula,Pastel de pollo,1,4500,efectivo,completada
+V-03585,24/11/2026,11:31,Paula,Café con leche,3,$3.500,efectivo,completada
+V-03586,24/11/2026,11:43,Paula,Pan de bono,2,"2,500.00",datáfono,completada
+V-03587,24-nov-2026,11:55,Paula,Pan de bono,1,2500,efectivo,completada
+V-03588,24/11/2026,12:03,Paula,Pan aliñado,1,1500,datáfono,completada
+V-03589,24/11/2026,12:09,Paula,Almojábana,2,2.500,efectivo,completada
+V-03590,24-nov-2026,12:22,Paula,Pan de sal,10,500,datáfono,completada
+V-03591,24/11/2026,12:30,Paula,BUÑUELO,2,2.500,efectivo,completada
+V-03592,2026-11-24,12:40,Paula,Café con leche,2,3500,efectivo,completada
+V-03593,24/11/2026,12:41,Paula,Tinto,2,2000,efectivo,completada
+V-03594,2026-11-24,12:42,Paula,Arepa de choclo,2,$5.000,datáfono,completada
+V-03595,2026-11-24,12:55,Paula,Pan aliñado,1,1500,efectivo,completada
+V-03596,2026-11-24,12:58,Paula,Pan aliñado,4,"1.500,00",efectivo,completada
+V-03597,2026-11-24,13:01,Paula,Pan de bono,4,2.500,efectivo,completada
+V-03598,2026-11-24,13:03,Paula,pan de bono,6,2500,datáfono,completada
+V-03599,2026-11-24,13:15,Paula,PAN DE SAL,8,500,efectivo,completada
+V-03600,24/11/2026,13:18,Paula,pan de sal,5,500,efectivo,completada
+V-03601,24/11/2026,13:30,Paula,Croissant,1,4500,efectivo,completada
+V-03602,2026-11-24,13:34,Paula,PAN ALIÑADO,2,1.500,datáfono,completada
+V-03603,24/11/2026,13:35,Paula,Pan d bono,3,$ 2500,efectivo,completada
+V-03604,24/11/2026,13:38,Paula,Pan de sal,2,500,datáfono,completada
+V-03605,24/11/2026,13:44,Paula,Pan aliñado,4,$ 1500,datáfono,completada
+V-03606,24/11/2026,13:58,Paula,pan de bono,1,$ 2500,datáfono,completada
+V-03607,2026-11-24,14:05,Andrés,Porción de torta,1,7.000,efectivo,completada
+V-03608,2026-11-24,14:17,Andrés,Pan de sal,2,500,efectivo,completada
+V-03609,24-nov-2026,14:20,Andrés,Almojábana,3,$2.500,efectivo,completada
+V-03610,2026-11-24,14:30,Andrés,Almojábana,1,2.500,datáfono,completada
+V-03611,2026-11-24,14:49,Andrés,Croissant,2,4500,efectivo,completada
+V-03612,24/11/2026,14:53,Andrés,Tinto,1,2000,efectivo,completada
+V-03613,2026-11-24,14:55,Andrés,Pastel de pollo,3,4500,efectivo,completada
+V-03614,2026-11-24,14:56,Andrés,Torta entera,1,45000,efectivo,completada
+V-03615,24/11/2026,15:06,Andrés,Pan de sal,5,500,datáfono,completada
+V-03616,24/11/2026,15:17,Andrés,Pan de bono,6,2.500,efectivo,completada
+V-03617,2026-11-24,15:26,Andrés,Pan de bono,2,$2.500,efectivo,completada
+V-03618,24/11/2026,15:26,Andrés,Pan de bono,4,$2.500,datáfono,completada
+V-03619,2026-11-24,15:30,Andrés,Pan de bono,4,2500,efectivo,completada
+V-03620,2026-11-24,15:35,Andrés,Pastel de pollo,2,4500,efectivo,completada
+V-03621,24-nov-2026,15:40,Andrés,Buñuelo,2,2500,datáfono,completada
+V-03622,2026-11-24,15:55,Andrés,Pan aliñado,1,$1.500,efectivo,completada
+V-03623,24/11/2026,16:12,Andrés,Pan aliñado,4,1500,efectivo,completada
+V-03624,24/11/2026,16:18,Andrés,Arepa de choclo,1,5000,datáfono,completada
+V-03625,2026-11-24,16:33,Andrés,Almojábana,3,$ 2500,efectivo,completada
+V-03626,2026-11-24,16:41,Andrés,Pan alinado,3,1500,efectivo,completada
+V-03627,24/11/2026,16:56,Andrés,pan aliñado,4,1.500,efectivo,completada
+V-03628,2026-11-24,17:13,Andrés,Almojábana,2,2500,datáfono,completada
+V-03629,2026-11-24,17:13,Andrés,Pan de bono,2,$2.500,datáfono,completada
+V-03630,2026-11-24,17:15,Andrés,Pan aliñado,1,$1.500,efectivo,completada
+V-03631,24/11/2026,17:16,Andrés,Café con leche,1,$3.500,efectivo,completada
+V-03632,24/11/2026,17:18,Andrés,Café con leche,1,3.500,efectivo,completada
+V-03633,2026-11-24,17:18,Andrés,Pan de bono,2,2500,efectivo,completada
+V-03634,24/11/2026,17:19,Andrés,Pan de bono ,1,2500,efectivo,completada
+V-03635,24/11/2026,17:22,Andrés,Pan aliñado,2,"1.500,00",efectivo,completada
+V-03636,2026-11-24,17:33,Andrés,Pan aliñado,2,1500,efectivo,completada
+V-03637,2026-11-24,17:36,Andrés,Almojábana,2,2500,datáfono,completada
+V-03638,2026-11-24,17:37,Andrés,Buñuelo,2,$2.500,datáfono,completada
+V-03639,24/11/2026,17:39,Andrés,pan aliñado,2,1500,efectivo,completada
+V-03640,24/11/2026,17:45,Andrés,Pan de sal,2,500,efectivo,completada
+V-03641,24/11/2026,17:48,Andrés,Tinto,1,2000,efectivo,completada
+V-03642,2026-11-24,17:58,Andrés,Pan de bono,2,2500,efectivo,completada
+V-03643,24/11/2026,18:06,Andrés,PASTEL DE POLLO,2,$4.500,efectivo,completada
+V-03644,24/11/2026,18:10,Andrés,Café con leche,3,"3.500,00",efectivo,completada
+V-03645,2026-11-24,18:14,Andrés,Tinto,2,2000,efectivo,completada
+V-03646,2026-11-24,18:15,Andrés,Pandebono,6,$2.500,efectivo,completada
+V-03647,2026-11-24,18:21,Andrés,Bunuelo,4,$ 2500,efectivo,completada
+V-03648,24/11/2026,18:25,Andrés,Almojábana,1,2.500,efectivo,completada
+V-03649,24/11/2026,18:25,Andrés,CROISSANT,2,4500,efectivo,completada
+V-03650,2026-11-24,18:47,Andrés,Pan de sal,2,$500,efectivo,completada
+V-03651,24/11/2026,18:49,Andrés,Tinto,1,2000,efectivo,completada
+V-03652,2026-11-24,18:49,Andrés,Pan aliñado,2,1500,efectivo,devuelta
+V-03653,24/11/2026,18:50,Andrés,Almojabana,3,2500,efectivo,completada
+V-03654,2026-11-24,18:56,Andrés,Buñuelo,4,$2.500,efectivo,completada
+V-03655,24/11/2026,19:10,Andrés,porción de torta,1,7000,efectivo,completada
+V-03656,2026-11-24,19:10,Andrés,Buñuelo,2,$2.500,datáfono,completada
+V-03657,2026-11-24,19:33,Andrés,Pan de bono,4,2500,datáfono,completada
+V-03658,2026-11-24,19:34,Andrés,Pan de sal ,2,500,datáfono,completada
+V-03659,2026-11-24,19:44,Andrés,Arepa de choclo,1,5.000,datáfono,completada
+V-03660,24/11/2026,19:47,Andrés,Pan de sal,10,$500,datáfono,completada
+V-03661,24/11/2026,19:57,Andrés,Arepa de choclo,1,5000,datáfono,completada
+V-03662,2026-11-24,20:04,Andrés,Pan aliñado,3,$ 1500,datáfono,completada
+V-03663,2026-11-24,20:05,Andrés,Pastel de pollo,1,4500,datáfono,completada
+V-03664,24-nov-2026,20:09,Andrés,Almojábana,3,2500,datáfono,completada
+V-03665,2026-11-24,20:12,Andrés,Pastel de pollo,1,4500,efectivo,completada
+V-03666,2026-11-24,20:30,Andrés,Pan de sal,2,$500,efectivo,completada
+V-03667,2026-11-24,20:33,Andrés,Porción de torta,1,7000,efectivo,completada
+V-03668,24/11/2026,20:37,Andrés,Almojábana,2,2.500,datáfono,completada
+V-03669,2026-11-25,06:00,Paula,Bunuelo,2,2.500,efectivo,completada
+V-03670,25/11/2026,06:03,Paula,Arepa de Choclo,2,5000,efectivo,completada
+V-03671,2026-11-25,06:04,Paula,Arepa de choclo,2,5000,efectivo,completada
+V-03672,2026-11-25,06:07,Paula,Almojábana,1,2500,datáfono,completada
+V-03673,2026-11-25,06:10,Paula,Tinto,1,2000,efectivo,completada
+V-03674,2026-11-25,06:19,Paula,Arepa de choclo,1,5000,efectivo,completada
+V-03675,2026-11-25,06:24,Paula,Café con leche,1,3500,efectivo,completada
+V-03676,25/11/2026,06:29,Paula,Café con leche,3,$3.500,efectivo,completada
+V-03677,2026-11-25,06:44,Paula,Pastel de pollo,2,$ 4500,efectivo,completada
+V-03678,2026-11-25,06:47,Paula,Tinto,1,$2.000,datáfono,completada
+V-03679,2026-11-25,07:15,Paula,Pan de bono ,2,2.500,efectivo,completada
+V-03680,2026-11-25,07:24,Paula,Pan de sal ,6,500,efectivo,completada
+V-03681,25-nov-2026,07:37,Paula,croissant,2,4500,efectivo,completada
+V-03682,2026-11-25,07:38,Paula,Buñuelo,4,2500,efectivo,completada
+V-03683,25-nov-2026,07:40,Paula,Almojábana,3,2500,efectivo,completada
+V-03684,2026-11-25,07:59,Paula,CROISSANT,2,4500,datáfono,completada
+V-03685,25/11/2026,08:00,Paula,Tinto,1,$2.000,efectivo,completada
+V-03686,25/11/2026,08:02,Paula,Pan de sal,5,500,efectivo,completada
+V-03687,25/11/2026,08:02,Paula,Pastel de pollo,1,4500,efectivo,completada
+V-03688,2026-11-25,08:25,Paula,Porción de torta,2,$7.000,efectivo,completada
+V-03689,25-nov-2026,08:29,Paula,Pan de bono,1,2500,efectivo,completada
+V-03690,25-nov-2026,08:34,Paula,Pastel de pollo,1,4500,efectivo,completada
+V-03691,2026-11-25,08:37,Paula,Café c/leche,3,$3.500,efectivo,completada
+V-03692,25/11/2026,08:40,Paula,Pan aliñado,4,$ 1500,efectivo,completada
+V-03693,25/11/2026,08:47,Paula,TINTO,3,2000,efectivo,completada
+V-03694,2026-11-25,08:47,Paula,Croissant,1,4.500,efectivo,completada
+V-03695,2026-11-25,08:49,Paula,Almojábana,1,2500,datáfono,completada
+V-03696,2026-11-25,08:59,Paula,Croissant,1,4500,efectivo,completada
+V-03697,2026-11-25,09:00,Paula, Buñuelo,2,2500,efectivo,completada
+V-03698,2026-11-25,09:01,Paula,Croissant,1,4500,efectivo,completada
+V-03699,2026-11-25,09:08,Paula,Tinto,1,2000,datáfono,completada
+V-03700,2026-11-25,09:16,Paula,almojábana,2,"2,500.00",datáfono,completada
+V-03701,2026-11-25,09:24,Paula,Pan aliñado,2,1500,efectivo,completada
+V-03702,25/11/2026,09:26,Paula,PASTEL DE POLLO,2,"4,500.00",datáfono,completada
+V-03703,2026-11-25,09:29,Paula,Pan de sal ,8,500,datáfono,completada
+V-03704,25-nov-2026,09:46,Paula,Café c/leche,3,3500,efectivo,completada
+V-03705,25/11/2026,09:47,Paula,Pan de sal,5,500,efectivo,completada
+V-03706,2026-11-25,09:47,Paula,Pan aliñado,3,1.500,efectivo,completada
+V-03707,25/11/2026,09:48,Paula,Pan de bono,4,"2,500.00",efectivo,completada
+V-03708,2026-11-25,09:48,Paula,Arepa de choclo,1,"5,000.00",datáfono,completada
+V-03709,25/11/2026,09:50,Paula,Pan de sal,5,500,datáfono,completada
+V-03710,2026-11-25,10:03,Paula,PASTEL DE POLLO,3,$4.500,efectivo,completada
+V-03711,25/11/2026,10:15,Paula, Buñuelo,4,2500,efectivo,completada
+V-03712,25/11/2026,10:22,Paula,Pastel de pollo,1,$ 4500,efectivo,completada
+V-03713,2026-11-25,10:25,Paula,Croissant,1,$4.500,efectivo,completada
+V-03714,2026-11-25,10:43,Paula,Pan de bono,2,2500,datáfono,completada
+V-03715,25/11/2026,10:44,Paula,Tinto,2,$2.000,datáfono,completada
+V-03716,25-nov-2026,10:53,Paula,PAN ALIÑADO,4,1500,efectivo,completada
+V-03717,2026-11-25,11:01,Paula,Torta entera,1,45000,datáfono,completada
+V-03718,2026-11-25,11:10,Paula,Porcion de torta,2,7000,datáfono,completada
+V-03719,25/11/2026,11:25,Paula,PASTEL DE POLLO,2,4.500,datáfono,completada
+V-03720,25/11/2026,11:32,Paula,Pastel de pollo,1,4500,efectivo,completada
+V-03721,2026-11-25,11:36,Paula,Pan de bono,1,$ 2500,datáfono,completada
+V-03722,2026-11-25,11:51,Paula,Tinto,1,2000,datáfono,completada
+V-03723,2026-11-25,11:54,Paula,Tinto,1,$ 2000,efectivo,completada
+V-03724,25/11/2026,11:55,Paula,Buñuelo,2,"2,500.00",efectivo,completada
+V-03725,25-nov-2026,12:01,Paula,Pan de bono,3,$2.500,efectivo,completada
+V-03726,2026-11-25,12:29,Paula,Pan de bono,1,2500,efectivo,completada
+V-03727,25-nov-2026,12:57,Paula,Pan de bono ,3,"2,500.00",datáfono,completada
+V-03728,25/11/2026,12:59,Paula,Pan de sal,6,500,datáfono,completada
+V-03729,2026-11-25,12:59,Paula,Pan de sal,6,500,efectivo,completada
+V-03730,25/11/2026,13:06,Paula, Pastel de pollo,1,$4.500,datáfono,completada
+V-03731,25/11/2026,13:09,Paula,Arepa de choclo,1,5000,datáfono,completada
+V-03732,25/11/2026,13:11,Paula,Pastel de pollo,2,4500,efectivo,completada
+V-03733,25/11/2026,13:15,Paula,Pan de bono,3,$2.500,datáfono,completada
+V-03734,2026-11-25,13:26,Paula,Pan de sal,8,500,datáfono,completada
+V-03735,2026-11-25,13:26,Paula,Pastel de pollo,1,4500,datáfono,completada
+V-03736,25/11/2026,13:39,Paula,Pan alinado,2,1500,efectivo,completada
+V-03737,2026-11-25,13:48,Paula,Tinto,3,2000,efectivo,completada
+V-03738,25/11/2026,13:56,Paula,Buñuelo,3,"2,500.00",datáfono,completada
+V-03739,25/11/2026,13:57,Paula, Pastel de pollo,2,4500,efectivo,completada
+V-03740,2026-11-25,14:01,Andrés,Croissant,1,4500,efectivo,completada
+V-03741,2026-11-25,14:13,Andrés,Pandebono,1,"2,500.00",efectivo,completada
+V-03742,25/11/2026,14:19,Andrés,Croissant,2,4500,efectivo,completada
+V-03743,25/11/2026,14:30,Andrés,Pastel de pollo,2,4500,efectivo,completada
+V-03744,25/11/2026,14:34,Andrés,Tinto,2,2.000,efectivo,completada
+V-03745,25/11/2026,14:37,Andrés,Pastel de pollo,1,"4,500.00",datáfono,completada
+V-03746,2026-11-25,14:47,Andrés,Pan de sal,4,$500,datáfono,completada
+V-03747,25/11/2026,14:51,Andrés,Tinto,2,2000,efectivo,completada
+V-03748,2026-11-25,14:54,Andrés,Pan de sal ,10,500,efectivo,completada
+V-03749,25/11/2026,15:00,Andrés,pastel de pollo,2,"4.500,00",datáfono,completada
+V-03750,2026-11-25,15:05,Andrés,Pan de sal,6,500,efectivo,completada
+V-03751,25/11/2026,15:11,Andrés,Porción de torta,2,7000,efectivo,completada
+V-03752,2026-11-25,15:37,Andrés,Tinto,3,2.000,datáfono,completada
+V-03753,2026-11-25,15:42,Andrés,Pan aliñado,1,"1,500.00",efectivo,completada
+V-03754,2026-11-25,15:48,Andrés,pastel de pollo,1,$4.500,datáfono,completada
+V-03755,25/11/2026,15:49,Andrés,Tinto,1,2.000,datáfono,completada
+V-03756,25/11/2026,15:52,Andrés,Pan de sal,2,500,efectivo,completada
+V-03757,25-nov-2026,16:17,Andrés,Café con leche,1,$3.500,efectivo,completada
+V-03758,2026-11-25,16:22,Andrés,pan de sal,8,$500,efectivo,completada
+V-03759,25/11/2026,16:34,Andrés,Arepa de choclo,1,5000,datáfono,completada
+V-03760,2026-11-25,16:36,Andrés,Pastel de pollo,3,4500,datáfono,completada
+V-03761,2026-11-25,16:37,Andrés,Pan de sal,5,500,efectivo,completada
+V-03762,2026-11-25,16:39,Andrés,Pan de bono,2,2500,efectivo,completada
+V-03763,25/11/2026,16:39,Andrés,Café con leche,2,$3.500,efectivo,completada
+V-03764,2026-11-25,16:41,Andrés,Croissant,3,4.500,efectivo,completada
+V-03765,2026-11-25,16:45,Andrés,pan aliñado,3,1500,efectivo,completada
+V-03766,2026-11-25,16:54,Andrés,Pan de bono,3,2.500,efectivo,completada
+V-03767,2026-11-25,17:01,Andrés,PAN ALIÑADO,4,"1,500.00",efectivo,completada
+V-03768,25/11/2026,17:01,Andrés,PAN DE SAL,8,$500,datáfono,completada
+V-03769,25/11/2026,17:27,Andrés, Buñuelo,3,2500,efectivo,completada
+V-03770,25-nov-2026,17:36,Andrés,Pandebono,1,$2.500,efectivo,completada
+V-03771,2026-11-25,18:00,Andrés,Pan de sal ,4,500,efectivo,completada
+V-03772,2026-11-25,18:01,Andrés,Pan de bono,4,"2.500,00",efectivo,completada
+V-03773,25-nov-2026,18:09,Andrés,Pan de bono ,1,2500,efectivo,completada
+V-03774,2026-11-25,18:10,Andrés,Pan de bono,6,$2.500,datáfono,completada
+V-03775,2026-11-25,18:15,Andrés,Pan de sal ,8,$ 500,datáfono,completada
+V-03776,25-nov-2026,18:15,Andrés,Pan de sal,4,500,datáfono,completada
+V-03777,25/11/2026,18:21,Andrés,Tinto,1,$2.000,efectivo,completada
+V-03778,2026-11-25,18:24,Andrés,Porción de torta,1,7000,efectivo,completada
+V-03779,25/11/2026,18:27,Andrés,pastel de pollo,2,4.500,datáfono,completada
+V-03780,25/11/2026,18:48,Andrés,PAN DE BONO,3,2500,datáfono,completada
+V-03781,2026-11-25,19:01,Andrés,Pastel de pollo,1,4500,efectivo,completada
+V-03782,2026-11-25,19:04,Andrés,Arepa de choclo,2,5.000,efectivo,completada
+V-03783,2026-11-25,19:20,Andrés,Pan de bono,2,2500,efectivo,completada
+V-03784,25/11/2026,19:31,Andrés,Buñuelo,1,2500,datáfono,completada
+V-03785,25/11/2026,19:36,Andrés,Pan de bono,3,2500,datáfono,completada
+V-03786,25-nov-2026,19:37,Andrés,Buñuelo,2,"2,500.00",datáfono,completada
+V-03787,25/11/2026,19:39,Andrés,Pan de bono,1,2.500,datáfono,completada
+V-03788,25/11/2026,19:41,Andrés,Pan de bono,1,2.500,efectivo,completada
+V-03789,25-nov-2026,19:52,Andrés,Pan de sal,4,500,efectivo,completada
+V-03790,2026-11-25,19:58,Andrés,arepa de choclo,1,5.000,efectivo,completada
+V-03791,2026-11-25,20:05,Andrés,Tinto,1,$2.000,efectivo,completada
+V-03792,2026-11-25,20:07,Andrés,Arepa de choclo,1,5.000,efectivo,completada
+V-03793,2026-11-25,20:09,Andrés,Pastel de pollo,2,4500,efectivo,completada
+V-03794,2026-11-25,20:09,Andrés,Pastel de pollo,1,$4.500,datáfono,completada
+V-03795,2026-11-25,20:23,Andrés,Pan de sal,4,500.00,datáfono,completada
+V-03796,25/11/2026,20:31,Andrés,Café con leche,2,$3.500,efectivo,completada
+V-03797,25/11/2026,20:32,Andrés,Pastel de pollo,3,4.500,efectivo,completada
+V-03798,2026-11-25,20:40,Andrés,Buñuelo,1,2500,efectivo,completada
+V-03799,25-nov-2026,20:40,Andrés,ALMOJABANA,3,2500,efectivo,completada
+V-03800,25/11/2026,20:49,Andrés,Tinto,1,2.000,efectivo,completada
+V-03801,25/11/2026,20:53,Andrés,Porción de torta,1,7000,efectivo,completada
+V-03802,2026-11-25,20:58,Andrés,Pan de bono,4,2.500,efectivo,completada
+V-03803,2026-11-26,06:09,Paula,Arepa de choclo,2,5.000,efectivo,completada
+V-03804,2026-11-26,06:24,Paula,Pan de sal,8,500,efectivo,completada
+V-03805,2026-11-26,06:24,Paula,Pan de sal,2,"500,00",datáfono,completada
+V-03806,2026-11-26,06:31,Paula,Buñuelo,1,2.500,efectivo,completada
+V-03807,2026-11-26,06:40,Paula,Pan de sal,5,500,datáfono,completada
+V-03808,2026-11-26,06:48,Paula,tinto,2,"2.000,00",efectivo,completada
+V-03809,2026-11-26,06:48,Paula,Pan de sal,4,$500,efectivo,completada
+V-03810,2026-11-26,06:56,Paula,TINTO,1,2000,,completada
+V-03811,26/11/2026,06:59,Paula,Pan de bono,1,$2.500,efectivo,completada
+V-03812,2026-11-26,07:01,Paula,Pan aliñado,4,1500,efectivo,completada
+V-03813,26/11/2026,07:11,Paula,Buñuelo,3,2500,datáfono,completada
+V-03814,2026-11-26,07:12,Paula,Arepa de Choclo,1,5000,efectivo,completada
+V-03815,2026-11-26,07:13,Paula,Pan aliñado,1,"1.500,00",datáfono,completada
+V-03816,2026-11-26,07:15,Paula,Almojábana,3,2500,efectivo,completada
+V-03817,26/11/2026,07:18,Paula,AREPA DE CHOCLO,1,$5.000,datáfono,completada
+V-03818,2026-11-26,07:34,Paula,Café con leche,1,3.500,efectivo,completada
+V-03819,2026-11-26,07:34,Paula,Buñuelo,2,2.500,efectivo,completada
+V-03820,2026-11-26,07:36,Paula,Pastel de pollo,1,4500,efectivo,completada
+V-03821,26/11/2026,07:48,Paula,Tinto,1,2000,efectivo,completada
+V-03822,26/11/2026,07:58,Paula,Cafe con leche,1,3500,efectivo,completada
+V-03823,26/11/2026,08:20,Paula,Buñuelo,2,"2.500,00",efectivo,completada
+V-03824,2026-11-26,08:23,Paula,Tinto,2,2000,datáfono,completada
+V-03825,2026-11-26,08:35,Paula,Pastel de pollo,3,4500,efectivo,completada
+V-03826,2026-11-26,08:36,Paula,porción de torta,1,"7,000.00",datáfono,completada
+V-03827,26/11/2026,08:39,Paula,Pan de sal,6,$500,efectivo,completada
+V-03828,26/11/2026,08:42,Paula,Pan de sal,6,500,datáfono,completada
+V-03829,26-nov-2026,08:44,Paula,Pan de bono,2,2.500,efectivo,completada
+V-03830,2026-11-26,08:50,Paula,croissant,2,4500,efectivo,completada
+V-03831,2026-11-26,08:54,Paula,Pan de sal,2,$500,efectivo,completada
+V-03832,26/11/2026,09:00,Paula,Pan aliñado,1,1500,datáfono,completada
+V-03833,26-nov-2026,09:12,Paula,Almojábana,2,2500,efectivo,completada
+V-03834,26/11/2026,09:37,Paula,Buñuelo,4,$2.500,datáfono,completada
+V-03835,26/11/2026,09:40,Paula,Café con leche,1,3500,efectivo,completada
+V-03836,26/11/2026,09:41,Paula,Pan de bono,6,"2,500.00",efectivo,completada
+V-03837,26-nov-2026,09:47,Paula,Pan de bono,1,2500,datáfono,completada
+V-03838,26-nov-2026,09:58,Paula,Pan de sal,6,$500,efectivo,completada
+V-03839,26-nov-2026,10:02,Paula,Arepa de choclo,2,$5.000,datáfono,completada
+V-03840,2026-11-26,10:08,Paula,Buñuelo,2,2500,efectivo,completada
+V-03841,26-nov-2026,10:10,Paula,croissant,1,4500,efectivo,completada
+V-03842,26/11/2026,10:15,Paula,Buñuelo,2,2500,datáfono,completada
+V-03843,2026-11-26,10:16,Paula,Almojábana,2,$2.500,datáfono,completada
+V-03844,26/11/2026,10:20,Paula,Pan de sal,2,500.00,efectivo,completada
+V-03845,2026-11-26,10:21,Paula,Buñuelo,3,$2.500,efectivo,completada
+V-03846,26/11/2026,10:21,Paula,Tinto ,3,$2.000,efectivo,completada
+V-03847,2026-11-26,10:24,Paula,Café con leche,1,3.500,efectivo,completada
+V-03848,2026-11-26,10:32,Paula,Pan aliñado,1,$1.500,efectivo,completada
+V-03849,2026-11-26,10:33,Paula,Pastel de pollo,2,4.500,efectivo,completada
+V-03850,26/11/2026,10:38,Paula,AREPA DE CHOCLO,1,"5,000.00",efectivo,completada
+V-03851,26/11/2026,10:46,Paula,porción de torta,1,7.000,efectivo,completada
+V-03852,2026-11-26,10:52,Paula,Arepa de choclo,1,5000,datáfono,completada
+V-03853,2026-11-26,10:59,Paula,pan de sal,5,500,efectivo,completada
+V-03854,2026-11-26,10:59,Paula,Pan de bono,1,$2.500,efectivo,completada
+V-03855,2026-11-26,11:00,Paula,Pan de bono,1,$2.500,efectivo,completada
+V-03856,2026-11-26,11:04,Paula,Tinto,3,2000,efectivo,completada
+V-03857,26-nov-2026,11:09,Paula,PAN DE BONO,6,2500,efectivo,completada
+V-03858,2026-11-26,11:12,Paula,Almojábana,3,2500,datáfono,completada
+V-03859,2026-11-26,11:15,Paula,Pan de bono,2,"2.500,00",efectivo,completada
+V-03860,2026-11-26,11:37,Paula,Arepa de choclo,1,$5.000,datáfono,completada
+V-03861,2026-11-26,11:38,Paula,PASTEL DE POLLO,1,$4.500,efectivo,completada
+V-03862,26/11/2026,12:01,Paula,Buñuelo,1,2500,efectivo,completada
+V-03863,2026-11-26,12:04,Paula,Café con leche,1,$3.500,efectivo,completada
+V-03864,26-nov-2026,12:06,Paula,Pan de sal,5,$ 500,efectivo,completada
+,,,,,,,,
+V-03865,2026-11-26,12:07,Paula,Croissant,1,"4.500,00",datáfono,completada
+V-03866,2026-11-26,12:38,Paula,Tinto,1,2000,datáfono,completada
+V-03867,2026-11-26,12:38,Paula,CAFÉ CON LECHE,3,3500,,completada
+V-03868,2026-11-26,12:59,Paula,Pan de sal ,10,500,efectivo,completada
+V-03869,26/11/2026,13:12,Paula,Pan de sal,4,$500,efectivo,completada
+V-03870,26/11/2026,13:15,Paula,Buñuelo,2,2.500,efectivo,completada
+V-03871,2026-11-26,13:36,Paula,TINTO,1,2000,datáfono,completada
+V-03872,2026-11-26,14:05,Andrés,Café con leche,1,$3.500,efectivo,completada
+V-03873,2026-11-26,14:08,Andrés,Pan d bono,4,2500,efectivo,completada
+V-03874,2026-11-26,14:12,Andrés,Pandebono,1,2500,efectivo,completada
+V-03875,2026-11-26,14:23,Andrés,Tinto,1,$2.000,efectivo,completada
+V-03876,2026-11-26,14:41,Andrés,Tinto,2,2.000,efectivo,completada
+V-03877,26/11/2026,14:41,Andrés,Pan de bono,2,$2.500,datáfono,completada
+V-03878,26/11/2026,14:51,Andrés,Pan de sal,8,500,datáfono,completada
+V-03879,2026-11-26,15:04,Andrés,Pan aliñado,2,1500,datáfono,completada
+V-03880,26/11/2026,15:10,Andrés,Tinto,2,2.000,efectivo,completada
+V-03881,2026-11-26,15:14,Andrés,Croissant,1,4.500,datáfono,completada
+V-03882,2026-11-26,15:47,Andrés,Café con leche,1,3500,efectivo,completada
+V-03883,26-nov-2026,15:51,Andrés,Tinto,2,$2.000,efectivo,completada
+V-03884,26/11/2026,15:51,Andrés,Pan de bono,4,2500,efectivo,completada
+V-03885,2026-11-26,15:55,Andrés,Café con leche,1,$3.500,efectivo,completada
+V-03886,26/11/2026,16:01,Andrés,Buñuelo,4,$2.500,efectivo,completada
+V-03887,2026-11-26,16:02,Andrés,Buñuelo,1,2500,datáfono,completada
+V-03888,26/11/2026,16:08,Andrés,Tinto,3,2000,efectivo,completada
+V-03889,2026-11-26,16:12,Andrés,Pan de bono,1,$2.500,efectivo,completada
+V-03890,26/11/2026,16:24,Andrés,Café con leche,3,3.500,efectivo,completada
+V-03891,2026-11-26,16:27,Andrés,Café con leche,1,3500,efectivo,completada
+V-03892,26/11/2026,16:30,Andrés,Pan aliñado,1,1500,datáfono,completada
+V-03893,2026-11-26,16:30,Andrés,Pan d bono,1,2500,datáfono,completada
+V-03894,2026-11-26,16:35,Andrés,Pan de bono,6,2500,datáfono,completada
+V-03895,26/11/2026,16:44,Andrés,Pan de bono,2,2500,datáfono,completada
+V-03896,26/11/2026,16:46,Andrés,Café con leche,2,3.500,efectivo,completada
+V-03897,26/11/2026,17:08,Andrés,Almojábana,3,2500,datáfono,completada
+V-03898,2026-11-26,17:12,Andrés,Café con leche,1,$ 3500,datáfono,completada
+V-03899,2026-11-26,17:28,Andrés,Pan de sal,8,$500,datáfono,completada
+V-03900,2026-11-26,17:31,Andrés,Tinto ,1,$ 2000,efectivo,completada
+V-03901,2026-11-26,17:35,Andrés,Pan de bono,2,2500,efectivo,completada
+V-03902,2026-11-26,17:46,Andrés,Tinto,1,2000,efectivo,completada
+V-03903,26/11/2026,17:48,Andrés,Pan de bono,4,2500,datáfono,completada
+V-03904,2026-11-26,17:55,Andrés,Tinto,3,2000,efectivo,completada
+V-03905,2026-11-26,18:21,Andrés,Café con leche,1,$3.500,efectivo,completada
+V-03906,2026-11-26,18:24,Andrés,Pan aliñado,4,1500,efectivo,completada
+V-03907,2026-11-26,18:26,Andrés,Pastel de pollo,2,$4.500,datáfono,completada
+V-03908,2026-11-26,18:41,Andrés,Tinto,1,2000,efectivo,completada
+V-03909,26-nov-2026,18:48,Andrés,Tinto,2,2000,efectivo,completada
+V-03910,26/11/2026,18:55,Andrés,Pan aliñado,2,"1.500,00",datáfono,completada
+V-03911,2026-11-26,18:59,Andrés,PORCIÓN DE TORTA,1,"7,000.00",efectivo,devuelta
+V-03912,26/11/2026,19:03,Andrés,TINTO,2,$2.000,datáfono,completada
+V-03913,2026-11-26,19:05,Andrés,Pan de sal,6,500,efectivo,completada
+V-03914,26/11/2026,19:06,Andrés,Café con leche,1,3500,datáfono,completada
+V-03915,2026-11-26,19:22,Andrés,AREPA DE CHOCLO,1,5000,datáfono,completada
+V-03916,26-nov-2026,19:27,Andrés,croissant,1,$4.500,efectivo,completada
+V-03917,2026-11-26,19:28,Andrés,arepa de choclo,1,"5.000,00",datáfono,completada
+V-03918,2026-11-26,19:31,Andrés,Pan de sal,2,500,efectivo,completada
+V-03919,2026-11-26,19:37,Andrés,Croissant,2,4.500,efectivo,completada
+V-03920,26-nov-2026,19:37,Andrés,Café con leche,1,$3.500,efectivo,completada
+V-03921,2026-11-26,19:42,Andrés,Pastel de pollo,1,4500,efectivo,completada
+V-03922,26-nov-2026,19:45,Andrés,Pan alinado,1,"1.500,00",datáfono,completada
+V-03923,2026-11-26,20:01,Andrés,Pandebono,6,2500,datáfono,completada
+V-03924,2026-11-26,20:03,Andrés,Pan de sal,5,$ 500,efectivo,completada
+V-03925,26-nov-2026,20:06,Andrés,Arepa de choclo,1,5000,efectivo,completada
+V-03926,2026-11-26,20:14,Andrés,ALMOJABANA,1,2500,,completada
+V-03927,2026-11-26,20:15,Andrés,Pan de sal,4,500,datáfono,completada
+V-03928,26/11/2026,20:17,Andrés,Almojabana,2,2500,efectivo,completada
+V-03929,26-nov-2026,20:19,Andrés, Buñuelo,4,2500,datáfono,completada
+V-03930,26/11/2026,20:28,Andrés,Almojábana,1,2500,efectivo,completada
+V-03931,2026-11-26,20:30,Andrés,Arepa de choclo,2,5000,datáfono,completada
+V-03932,26-nov-2026,20:31,Andrés,Pastel de pollo,3,4500,efectivo,completada
+V-03933,2026-11-26,20:35,Andrés,Buñuelo,4,2500,datáfono,completada
+V-03934,26-nov-2026,20:55,Andrés,Pan de sal,5,500,efectivo,completada
+V-03935,2026-11-26,20:55,Andrés,Porción de torta,2,7000,datáfono,completada
+V-03936,2026-11-27,06:23,Paula,Café con leche,2,3.500,datáfono,completada
+V-03937,27/11/2026,06:32,Paula,Buñuelo,4,2500,efectivo,completada
+V-03938,27-nov-2026,06:42,Paula,Pan de bono,4,2500,efectivo,completada
+V-03939,2026-11-27,06:43,Paula,Pan alinado,2,1500,datáfono,completada
+V-03940,2026-11-27,06:43,Paula,Pan de sal,6,$500,datáfono,completada
+V-03941,27-nov-2026,06:52,Paula,Tinto,3,$2.000,efectivo,completada
+V-03942,2026-11-27,06:55,Paula,Buñuelo,2,2500,,completada
+V-03943,27/11/2026,07:12,Paula,Café con leche,1,3.500,datáfono,completada
+V-03944,27-nov-2026,07:24,Paula,Almojábana,2,"2.500,00",datáfono,completada
+V-03945,2026-11-27,07:27,Paula,Café con leche,3,3500,efectivo,completada
+V-03946,27-nov-2026,07:36,Paula,Torta Entera,1,45000,efectivo,completada
+V-03947,2026-11-27,07:45,Paula,PASTEL DE POLLO,2,4500,efectivo,completada
+V-03948,27/11/2026,07:57,Paula,Bunuelo,2,2500,datáfono,completada
+V-03949,27/11/2026,08:04,Paula,Pan de sal,4,500,efectivo,completada
+V-03950,2026-11-27,08:06,Paula,AREPA DE CHOCLO,1,5.000,efectivo,completada
+V-03951,2026-11-27,08:11,Paula,Buñuelo,1,2500,efectivo,completada
+V-03952,2026-11-27,08:12,Paula, Buñuelo,1,2500,datáfono,completada
+V-03953,2026-11-27,08:25,Paula,Croissant ,1,4500,efectivo,completada
+V-03954,2026-11-27,08:31,Paula,Pan de bono,1,$2.500,datáfono,completada
+V-03955,2026-11-27,08:35,Paula,arepa de choclo,2,5000,datáfono,completada
+V-03956,27/11/2026,08:39,Paula,Tinto,1,2000,datáfono,completada
+V-03957,2026-11-27,08:45,Paula,Almojábana,2,2500,datáfono,completada
+V-03958,27-nov-2026,08:48,Paula,Pastel de pollo,1,4500,efectivo,completada
+V-03959,2026-11-27,09:38,Paula,Café con leche,3,$ 3500,efectivo,completada
+V-03960,27/11/2026,09:43,Paula,Croissant,3,$4.500,datáfono,completada
+V-03961,27/11/2026,09:45,Paula,Tinto,3,$2.000,efectivo,completada
+V-03962,2026-11-27,10:08,Paula,Pan de sal,6,$500,efectivo,completada
+V-03963,2026-11-27,10:14,Paula,Arepa de choclo,1,5000,efectivo,completada
+V-03964,27/11/2026,10:23,Paula,Pan de bono,2,$2.500,efectivo,completada
+V-03965,2026-11-27,10:38,Paula,PAN DE SAL,5,500,efectivo,completada
+V-03966,27/11/2026,10:42,Paula,pan aliñado,4,$1.500,efectivo,completada
+V-03967,2026-11-27,10:43,Paula,Almojábana,2,2500,datáfono,completada
+V-03968,2026-11-27,10:44,Paula,Porción de torta,1,7000,efectivo,completada
+V-03969,27/11/2026,10:47,Paula,Porción de torta,1,$7.000,efectivo,completada
+V-03970,2026-11-27,10:54,Paula,Arepa de choclo,2,5000,datáfono,completada
+V-03971,2026-11-27,10:55,Paula,Pandebono,4,"2,500.00",efectivo,completada
+V-03972,2026-11-27,11:03,Paula,Pan de bono,4,$ 2500,efectivo,completada
+V-03973,2026-11-27,11:07,Paula,Tinto,3,2000,efectivo,completada
+V-03974,27/11/2026,11:15,Paula,Pan de sal,10,500,efectivo,completada
+V-03975,2026-11-27,11:16,Paula,Pan de bono,2,$2.500,efectivo,completada
+V-03976,27/11/2026,11:18,Paula,Pan de sal ,8,500,efectivo,completada
+V-03977,2026-11-27,11:35,Paula,Buñuelo,4,$2.500,datáfono,completada
+V-03978,2026-11-27,11:38,Paula,Arepa de choclo,2,5.000,efectivo,completada
+V-03979,2026-11-27,11:42,Paula,Pan de sal,5,$500,datáfono,completada
+V-03980,2026-11-27,11:45,Paula,PAN DE BONO,1,2500,efectivo,completada
+V-03981,27/11/2026,11:48,Paula,Croissant,3,4500,efectivo,completada
+V-03982,2026-11-27,11:51,Paula,Pan de sal,4,500,efectivo,completada
+V-03983,27/11/2026,11:54,Paula,Pan de sal,8,500,datáfono,completada
+V-03984,2026-11-27,12:00,Paula,Croissant,3,4.500,efectivo,completada
+V-03985,27/11/2026,12:01,Paula,Pan de sal,6,500,efectivo,completada
+V-03986,27/11/2026,12:13,Paula,Pan de sal,4,500,efectivo,completada
+V-03987,2026-11-27,12:14,Paula,Arepa de choclo,1,5000,efectivo,completada
+V-03988,27/11/2026,12:15,Paula,Porción de torta,1,7.000,efectivo,completada
+V-03989,2026-11-27,12:21,Paula,Almojabana,3,2500,efectivo,completada
+V-03990,2026-11-27,12:23,Paula,Café con leche,1,3500,datáfono,completada
+V-03991,2026-11-27,12:27,Paula,CAFÉ CON LECHE,1,3500,datáfono,completada
+V-03992,2026-11-27,12:34,Paula,Tinto,2,2.000,efectivo,completada
+V-03993,27/11/2026,12:35,Paula,Pan de bono,2,2.500,datáfono,completada
+V-03994,27/11/2026,12:38,Paula,Croissant,3,4500,efectivo,completada
+V-03995,27/11/2026,12:40,Paula,Pan de sal,8,500,datáfono,completada
+V-03996,2026-11-27,12:40,Paula,Arepa de choclo,1,"5,000.00",efectivo,completada
+V-03997,27-nov-2026,12:41,Paula,Almojábana ,2,2500,datáfono,completada
+V-03998,27-nov-2026,12:46,Paula,Pan de bono,4,2500,efectivo,completada
+V-03999,27/11/2026,12:49,Paula,Almojabana,2,2500,efectivo,completada
+V-04000,27/11/2026,12:52,Paula,Buñuelo,2,"2.500,00",efectivo,completada
+V-04001,2026-11-27,12:55,Paula,Tinto,2,2000,datáfono,completada
+V-04002,2026-11-27,12:56,Paula,Pan de sal,10,500,datáfono,completada
+V-04003,27/11/2026,12:59,Paula,Pan de sal,10,500,efectivo,completada
+V-04004,27/11/2026,13:00,Paula,Pan de sal,10,500,datáfono,completada
+V-04005,27/11/2026,13:03,Paula,Pan de sal,5,500,efectivo,completada
+V-04006,2026-11-27,13:14,Paula,Café con leche,1,$3.500,datáfono,completada
+V-04007,2026-11-27,13:32,Paula,PAN DE SAL,2,$500,efectivo,completada
+V-04008,2026-11-27,13:36,Paula,pan aliñado,2,$ 1500,efectivo,completada
+V-04009,2026-11-27,13:37,Paula,Tinto,3,2000,datáfono,completada
+V-04010,27/11/2026,13:47,Paula,Pastel de pollo,1,$4.500,efectivo,completada
+V-04011,2026-11-27,13:52,Paula,Pan de sal ,4,500,efectivo,completada
+V-04012,27/11/2026,14:16,Andrés,AREPA DE CHOCLO,2,5000,datáfono,completada
+V-04013,2026-11-27,14:21,Andrés,Pan de sal,2,500,datáfono,completada
+V-04014,27/11/2026,14:28,Andrés,AREPA DE CHOCLO,2,5000,efectivo,completada
+V-04015,27/11/2026,14:32,Andrés,Café con leche,1,3500,efectivo,completada
+V-04016,27-nov-2026,14:34,Andrés,Pan de sal,6,"500,00",efectivo,completada
+V-04017,2026-11-27,14:42,Andrés,Pan de sal,2,$500,efectivo,completada
+V-04018,2026-11-27,14:44,Andrés,Pan de bono,4,2.500,datáfono,completada
+V-04019,27/11/2026,14:50,Andrés,Buñuelo,4,2500,efectivo,completada
+V-04020,27/11/2026,14:50,Andrés,Pan de bono,1,2.500,datáfono,completada
+V-04021,2026-11-27,14:51,Andrés,Buñuelo,2,$2.500,efectivo,completada
+V-04022,2026-11-27,14:53,Andrés,Tinto,3,2000,efectivo,completada
+V-04023,27-nov-2026,14:56,Andrés,Porción de torta,2,7000,efectivo,completada
+V-04024,2026-11-27,15:18,Andrés,Almojábana ,3,2.500,datáfono,completada
+V-04025,2026-11-27,15:26,Andrés,Tinto,1,$ 2000,efectivo,completada
+V-04026,2026-11-27,15:26,Andrés,Café con leche,1,3500,efectivo,completada
+V-04027,2026-11-27,15:32,Andrés,Pan de bono,6,2500,datáfono,completada
+V-04028,2026-11-27,15:33,Andrés,Porción de torta,1,$7.000,efectivo,completada
+V-04029,27/11/2026,15:38,Andrés,Pan de sal,5,500,efectivo,completada
+V-04030,2026-11-27,15:41,Andrés,Tinto ,1,$2.000,efectivo,completada
+V-04031,2026-11-27,15:47,Andrés,Pandebono,6,$2.500,datáfono,completada
+V-04032,2026-11-27,15:51,Andrés,Pan de sal,2,$500,efectivo,completada
+V-04033,27/11/2026,15:54,Andrés,Pan de bono ,2,$2.500,efectivo,completada
+V-04034,27-nov-2026,15:58,Andrés,AREPA DE CHOCLO,1,$5.000,datáfono,completada
+V-04035,2026-11-27,16:01,Andrés,BUÑUELO,2,2500,efectivo,completada
+V-04036,2026-11-27,16:08,Andrés,Pan de bono ,6,2.500,datáfono,completada
+V-04037,2026-11-27,16:08,Andrés,café con leche,2,$3.500,efectivo,completada
+V-04038,2026-11-27,16:16,Andrés,Buñuelo,2,2500,efectivo,completada
+V-04039,27-nov-2026,16:23,Andrés,Pan de sal,8,500,efectivo,completada
+V-04040,27/11/2026,16:40,Andrés,Pan aliñado,1,1500,datáfono,completada
+V-04041,2026-11-27,16:42,Andrés,Buñuelo,2,2500,efectivo,completada
+V-04042,2026-11-27,16:43,Andrés,Arepa de choclo,1,5000,efectivo,completada
+V-04043,27/11/2026,16:50,Andrés,Pan de bono,6,2500,efectivo,completada
+V-04044,27-nov-2026,17:19,Andrés,pan de bono,1,2500,efectivo,completada
+V-04045,27-nov-2026,17:21,Andrés,Almojábana,1,$2.500,datáfono,completada
+V-04046,2026-11-27,17:28,Andrés,Pan de bono,3,2500,datáfono,completada
+V-04047,2026-11-27,17:29,Andrés,Almojábana,2,$2.500,efectivo,completada
+V-04048,27/11/2026,17:33,Andrés,PORCIÓN DE TORTA,2,"7,000.00",efectivo,completada
+V-04049,2026-11-27,17:34,Andrés,Café c/leche,3,"3.500,00",datáfono,completada
+V-04050,2026-11-27,17:34,Andrés,porción de torta,1,7000,efectivo,completada
+V-04051,2026-11-27,17:36,Andrés,Croissant,1,4500,efectivo,completada
+V-04052,27/11/2026,17:37,Andrés,Pan de sal,8,500,datáfono,completada
+V-04053,27/11/2026,17:37,Andrés,Pan de sal,4,500,efectivo,completada
+V-04054,27/11/2026,18:00,Andrés,Pastel de pollo,1,4500,efectivo,completada
+V-04055,2026-11-27,18:05,Andrés,TINTO,2,$2.000,datáfono,completada
+V-04056,27/11/2026,18:17,Andrés,Café con leche,1,3.500,efectivo,completada
+V-04057,2026-11-27,18:51,Andrés,pan de sal,2,500,datáfono,completada
+V-04058,2026-11-27,18:55,Andrés,Buñuelo,2,2.500,efectivo,completada
+V-04059,2026-11-27,19:00,Andrés,Pan de sal,2,"500,00",datáfono,completada
+V-04060,27/11/2026,19:00,Andrés,Pastel de pollo,3,$4.500,efectivo,completada
+V-04061,27/11/2026,19:19,Andrés,Tinto,2,2000,efectivo,completada
+V-04062,27-nov-2026,19:33,Andrés,Pan de sal,2,500,efectivo,completada
+V-04063,27-nov-2026,19:38,Andrés,Pan de bono,6,2500,efectivo,completada
+V-04064,27/11/2026,19:44,Andrés,Buñuelo,2,2500,efectivo,completada
+V-04065,27/11/2026,19:54,Andrés,Tinto,2,2.000,datáfono,completada
+V-04066,27-nov-2026,20:04,Andrés,PAN DE SAL,4,500,efectivo,completada
+V-04067,27/11/2026,20:15,Andrés,Pan de bono,2,2500,efectivo,completada
+V-04068,2026-11-27,20:15,Andrés,Tinto,2,"2.000,00",efectivo,completada
+V-04069,2026-11-27,20:18,Andrés,Pan de sal,10,500,efectivo,completada
+V-04070,2026-11-27,20:30,Andrés,Buñuelo,1,2.500,efectivo,completada
+V-04071,2026-11-27,20:36,Andrés,Pastel de pollo,1,4500,efectivo,devuelta
+V-04072,2026-11-27,20:49,Andrés,Buñuelo,1,2.500,efectivo,completada
+V-04073,2026-11-27,20:54,Andrés,BUÑUELO,2,"2,500.00",datáfono,completada
+V-04074,2026-11-27,20:54,Andrés,Cafe con leche,2,3500,datáfono,completada
+V-04075,28/11/2026,06:04,Paula,Pan de sal,4,500,datáfono,completada
+V-04076,28/11/2026,06:04,Paula,Croissant,1,4500,efectivo,completada
+V-04077,28/11/2026,06:05,Paula,Tinto,1,$2.000,efectivo,completada
+V-04078,28-nov-2026,06:22,Paula,Pan aliñado,1,$1.500,datáfono,completada
+V-04079,28/11/2026,06:30,Paula,PAN DE BONO,1,2500,efectivo,completada
+V-04080,28-nov-2026,06:32,Paula,Café c/leche,1,3500,efectivo,completada
+V-04081,2026-11-28,06:35,Paula,Pan de sal ,5,500.00,datáfono,completada
+V-04082,2026-11-28,06:37,Paula,Pastel de pollo,1,4500,datáfono,completada
+V-04083,28/11/2026,06:38,Paula,Tinto,1,2000,efectivo,completada
+V-04084,28-nov-2026,06:39,Paula,Almojábana,2,"2.500,00",efectivo,completada
+V-04085,2026-11-28,06:40,Paula,Pan de bono,4,2500,datáfono,completada
+V-04086,28/11/2026,06:44,Paula,Tinto ,2,2000,datáfono,completada
+V-04087,2026-11-28,06:47,Paula,Café con leche,2,"3.500,00",efectivo,completada
+id_venta,fecha,hora,cajero,producto,cantidad,precio_unitario,medio_pago,estado
+V-04088,2026-11-28,07:00,Paula,Pan de bono,6,$ 2500,datáfono,completada
+V-04089,2026-11-28,07:01,Paula,Pan de bono,6,2.500,datáfono,completada
+V-04090,2026-11-28,07:03,Paula,Arepa de choclo,1,$5.000,datáfono,completada
+V-04091,28/11/2026,07:19,Paula,Tinto,1,2000,datáfono,completada
+V-04092,28-nov-2026,07:30,Paula,Porción de torta,1,$7.000,efectivo,completada
+V-04093,2026-11-28,07:41,Paula,Tinto,1,2.000,efectivo,completada
+V-04094,2026-11-28,07:52,Paula,Pan de bono,4,$2.500,datáfono,completada
+V-04095,28-nov-2026,07:56,Paula, Buñuelo,2,$2.500,efectivo,completada
+V-04096,2026-11-28,08:00,Paula,Porción de torta,2,$7.000,datáfono,completada
+V-04097,2026-11-28,08:14,Paula,Café c/leche,1,3500,datáfono,completada
+V-04098,2026-11-28,08:15,Paula,Tinto,1,2000,efectivo,completada
+V-04099,28/11/2026,08:15,Paula,Tinto,3,$ 2000,datáfono,completada
+V-04100,28/11/2026,08:17,Paula,torta entera,1,45000,datáfono,completada
+V-04101,2026-11-28,08:28,Paula,Pan de sal ,8,"500,00",datáfono,completada
+V-04102,2026-11-28,08:28,Paula,PAN ALIÑADO,1,1500,efectivo,completada
+V-04103,28-nov-2026,08:31,Paula,Pan aliñado,2,1500,,completada
+V-04104,2026-11-28,08:35,Paula,Café c/leche,2,$3.500,efectivo,completada
+V-04105,28/11/2026,08:40,Paula,Croissant ,1,4.500,efectivo,completada
+V-04106,2026-11-28,08:40,Paula,Torta entera,1,45000,efectivo,completada
+V-04107,2026-11-28,08:40,Paula,Pan de bono,6,"2,500.00",efectivo,completada
+V-04108,2026-11-28,08:42,Paula,Pan de bono,2,$2.500,efectivo,completada
+V-04109,28/11/2026,08:46,Paula,Buñuelo,2,2.500,efectivo,completada
+V-04110,2026-11-28,08:55,Paula,Croissant,2,4500,datáfono,completada
+V-04111,28/11/2026,09:09,Paula,Arepa de choclo,1,5000,datáfono,completada
+V-04112,2026-11-28,09:10,Paula,Arepa de choclo,2,5000,efectivo,completada
+V-04113,28-nov-2026,09:16,Paula,Arepa de choclo,1,5000,efectivo,completada
+V-04114,2026-11-28,09:30,Paula,PASTEL DE POLLO,3,$4.500,efectivo,completada
+V-04115,2026-11-28,09:32,Paula,Pan de sal,2,500,efectivo,completada
+V-04116,2026-11-28,09:40,Paula,Cafe con leche,2,$3.500,datáfono,completada
+V-04117,28/11/2026,09:42,Paula,Buñuelo,2,2500,efectivo,completada
+V-04118,28-nov-2026,09:48,Paula,Arepa de choclo,1,"5,000.00",datáfono,completada
+V-04119,28/11/2026,09:51,Paula,Buñuelo,4,2.500,efectivo,completada
+V-04120,28-nov-2026,09:51,Paula,Pan de bono,1,2.500,efectivo,completada
+V-04121,2026-11-28,10:03,Paula,Pan de bono,3,2500,efectivo,completada
+V-04122,2026-11-28,10:04,Paula,Pan de sal,8,$500,datáfono,completada
+V-04123,28/11/2026,10:12,Paula,Pan de bono,1,2500,datáfono,completada
+V-04124,2026-11-28,10:14,Paula,Buñuelo,4,2500,efectivo,completada
+V-04125,2026-11-28,10:27,Paula,PAN DE SAL,8,500,datáfono,completada
+V-04126,28/11/2026,10:28,Paula,Croissant,1,$ 4500,efectivo,completada
+V-04127,2026-11-28,10:29,Paula,Arepa de choclo,1,5000,efectivo,completada
+V-04128,28/11/2026,10:29,Paula,Buñuelo,1,2500,efectivo,completada
+V-04129,2026-11-28,10:31,Paula,Almojábana,2,$2.500,efectivo,completada
+V-04130,2026-11-28,10:33,Paula,Café con leche,3,3500,datáfono,completada
+V-04131,28/11/2026,10:35,Paula,Café con leche,2,3.500,datáfono,completada
+V-04132,28/11/2026,10:43,Paula,Almojábana,3,2500,efectivo,completada
+V-04133,2026-11-28,10:47,Paula,Pan de sal,5,500,efectivo,completada
+V-04134,28-nov-2026,10:48,Paula,TINTO,1,2000,efectivo,completada
+V-04135,28/11/2026,10:54,Paula,Pan de sal,6,500,efectivo,completada
+V-04136,28/11/2026,10:58,Paula,PORCIÓN DE TORTA,1,7000,efectivo,completada
+V-04137,2026-11-28,11:00,Paula,Pan de bono,2,2500,efectivo,completada
+V-04138,28/11/2026,11:09,Paula,Croissant ,1,4.500,efectivo,completada
+V-04139,2026-11-28,11:13,Paula,arepa de choclo,1,5000,datáfono,completada
+V-04140,28/11/2026,11:26,Paula,Pastel de pollo,1,4.500,efectivo,completada
+V-04141,28/11/2026,11:37,Paula,Arepa de choclo,1,5000,datáfono,completada
+V-04142,2026-11-28,11:49,Paula,Pan de bono,1,2500,efectivo,completada
+V-04143,2026-11-28,11:50,Paula,croissant,3,4500,efectivo,completada
+V-04144,2026-11-28,12:08,Paula,Pan de sal ,5,$500,datáfono,completada
+V-04145,2026-11-28,12:16,Paula,Almojábana,3,2500,efectivo,completada
+V-04146,2026-11-28,12:19,Paula,Pastel de pollo,3,4500,efectivo,completada
+V-04147,2026-11-28,12:23,Paula,Croissant,3,4500,efectivo,completada
+V-04148,2026-11-28,12:24,Paula,Pan de sal ,6,500,datáfono,completada
+V-04149,28-nov-2026,12:24,Paula,Tinto,1,2000,efectivo,completada
+V-04150,2026-11-28,12:31,Paula,Pan de sal,4,$500,efectivo,completada
+V-04151,28-nov-2026,12:34,Paula,croissant,1,$4.500,datáfono,completada
+V-04152,2026-11-28,12:38,Paula,Buñuelo,1,2500,efectivo,completada
+V-04153,2026-11-28,12:38,Paula,buñuelo,2,2500,efectivo,completada
+V-04154,28/11/2026,12:45,Paula,pan de sal,6,500,efectivo,completada
+V-04155,28/11/2026,12:58,Paula,Pastel de pollo,1,4500,datáfono,completada
+V-04156,28/11/2026,12:59,Paula,Café con leche,3,3500,datáfono,completada
+V-04157,28/11/2026,13:01,Paula,Pan de bono ,2,2500,datáfono,completada
+V-04158,2026-11-28,13:05,Paula,Almojábana,2,2.500,efectivo,completada
+V-04159,28/11/2026,13:07,Paula,Pan alinado,1,1500,efectivo,completada
+V-04160,2026-11-28,13:15,Paula,Café con leche,1,$3.500,datáfono,completada
+V-04161,2026-11-28,13:18,Paula,Pan d bono,4,2500,efectivo,completada
+V-04162,2026-11-28,13:20,Paula,Pan de bono,2,2500,datáfono,completada
+V-04163,28/11/2026,13:31,Paula,Porción de torta,2,$7.000,efectivo,completada
+V-04164,2026-11-28,13:32,Paula,Almojábana,1,$2.500,datáfono,completada
+V-04165,28/11/2026,13:36,Paula, Buñuelo,2,2500,efectivo,completada
+V-04166,28/11/2026,13:43,Paula,AREPA DE CHOCLO,2,5000,efectivo,completada
+V-04167,28-nov-2026,13:44,Paula,Pan de bono,2,2.500,efectivo,completada
+V-04168,2026-11-28,13:53,Paula,Buñuelo,1,"2,500.00",datáfono,completada
+V-04169,28/11/2026,13:57,Paula,Croissant,1,4.500,efectivo,completada
+V-04170,2026-11-28,14:02,Andrés,Tinto,2,2000,efectivo,completada
+V-04171,2026-11-28,14:02,Andrés,AREPA DE CHOCLO,1,5000,efectivo,completada
+V-04172,28-nov-2026,14:03,Andrés,Buñuelo,3,2500,datáfono,completada
+V-04173,28/11/2026,14:11,Andrés, Buñuelo,2,2500,efectivo,completada
+V-04174,2026-11-28,14:21,Andrés,Almojábana,1,2500,efectivo,completada
+V-04175,28/11/2026,14:28,Andrés,Buñuelo,2,"2,500.00",efectivo,completada
+V-04176,28/11/2026,14:28,Andrés,Café con leche,1,3.500,datáfono,completada
+V-04177,28/11/2026,14:37,Andrés,Café con leche,2,3.500,efectivo,completada
+V-04178,28/11/2026,14:40,Andrés,Tinto,3,2000,datáfono,completada
+V-04179,2026-11-28,15:03,Andrés,Arepa de choclo,1,5.000,datáfono,completada
+V-04180,2026-11-28,15:05,Andrés,Pan de sal,2,500,datáfono,completada
+V-04181,2026-11-28,15:06,Andrés,Café con leche,1,3500,datáfono,completada
+V-04182,2026-11-28,15:25,Andrés,Tinto,2,2000,efectivo,completada
+V-04183,2026-11-28,15:35,Andrés,Bunuelo,3,2500,efectivo,completada
+V-04184,2026-11-28,15:36,Andrés,Arepa de choclo,1,$5.000,datáfono,completada
+V-04185,28-nov-2026,15:42,Andrés,Buñuelo,2,$2.500,efectivo,completada
+V-04186,28/11/2026,15:54,Andrés,Porción de torta,2,"7.000,00",datáfono,completada
+V-04187,28/11/2026,16:00,Andrés,Tinto,3,2000,datáfono,completada
+V-04188,2026-11-28,16:01,Andrés,PORCIÓN DE TORTA,1,7000,efectivo,completada
+V-04189,28/11/2026,16:03,Andrés,Buñuelo,4,"2,500.00",datáfono,completada
+V-04190,28/11/2026,16:07,Andrés,Pan de bono,1,2500,datáfono,completada
+V-04191,28/11/2026,16:08,Andrés,Almojábana,2,2500,efectivo,completada
+V-04192,2026-11-28,16:13,Andrés,ALMOJABANA,2,"2,500.00",efectivo,completada
+V-04193,2026-11-28,16:16,Andrés,Pastel de pollo,3,4500,efectivo,completada
+V-04194,28/11/2026,16:17,Andrés,porción de torta,2,$7.000,efectivo,completada
+V-04195,28/11/2026,16:19,Andrés,Tinto,1,$2.000,efectivo,completada
+V-04196,2026-11-28,16:25,Andrés,Pan aliñado,3,1500,efectivo,completada
+V-04197,2026-11-28,16:32,Andrés, Buñuelo,3,2500,efectivo,completada
+V-04198,2026-11-28,16:35,Andrés,Café con leche,1,$3.500,datáfono,completada
+V-04199,2026-11-28,16:38,Andrés,Almojábana,3,2500,datáfono,completada
+V-04200,28-nov-2026,16:42,Andrés,PAN DE BONO,2,2500,datáfono,completada
+V-04201,2026-11-28,16:44,Andrés,Almojábana,2,2500,efectivo,completada
+V-04202,28/11/2026,16:47,Andrés,Almojábana,2,$2.500,datáfono,completada
+V-04203,28/11/2026,16:54,Andrés,PAN DE SAL,4,$500,datáfono,completada
+V-04204,2026-11-28,16:58,Andrés,Almojábana,2,"2,500.00",efectivo,completada
+V-04205,28/11/2026,16:59,Andrés, Pastel de pollo,2,4500,datáfono,completada
+V-04206,2026-11-28,17:02,Andrés,Pan de bono,1,"2,500.00",datáfono,completada
+V-04207,28/11/2026,17:10,Andrés,Almojábana,1,2500,efectivo,completada
+V-04208,28/11/2026,17:16,Andrés,Pan de bono,2,2500,datáfono,completada
+V-04209,2026-11-28,17:18,Andrés,Almojábana,3,$ 2500,efectivo,completada
+V-04210,28/11/2026,17:19,Andrés,Pan de bono,1,$2.500,efectivo,completada
+V-04211,28-nov-2026,17:42,Andrés,Pastel de pollo,3,4.500,efectivo,completada
+V-04212,2026-11-28,17:48,Andrés,Pastel de pollo,2,$ 4500,datáfono,completada
+V-04213,2026-11-28,17:51,Andrés,Pan de bono,1,$2.500,efectivo,completada
+V-04214,2026-11-28,17:55,Andrés,Croissant,1,4500,datáfono,completada
+V-04187,28/11/2026,16:00,Andrés,Tinto,3,2000,datáfono,completada
+V-04188,2026-11-28,16:01,Andrés,PORCIÓN DE TORTA,1,7000,efectivo,completada
+V-04189,28/11/2026,16:03,Andrés,Buñuelo,4,"2,500.00",datáfono,completada
+V-04190,28/11/2026,16:07,Andrés,Pan de bono,1,2500,datáfono,completada
+V-04191,28/11/2026,16:08,Andrés,Almojábana,2,2500,efectivo,completada
+V-04192,2026-11-28,16:13,Andrés,ALMOJABANA,2,"2,500.00",efectivo,completada
+V-04193,2026-11-28,16:16,Andrés,Pastel de pollo,3,4500,efectivo,completada
+V-04194,28/11/2026,16:17,Andrés,porción de torta,2,$7.000,efectivo,completada
+V-04195,28/11/2026,16:19,Andrés,Tinto,1,$2.000,efectivo,completada
+V-04196,2026-11-28,16:25,Andrés,Pan aliñado,3,1500,efectivo,completada
+V-04197,2026-11-28,16:32,Andrés, Buñuelo,3,2500,efectivo,completada
+V-04198,2026-11-28,16:35,Andrés,Café con leche,1,$3.500,datáfono,completada
+V-04199,2026-11-28,16:38,Andrés,Almojábana,3,2500,datáfono,completada
+V-04200,28-nov-2026,16:42,Andrés,PAN DE BONO,2,2500,datáfono,completada
+V-04201,2026-11-28,16:44,Andrés,Almojábana,2,2500,efectivo,completada
+V-04202,28/11/2026,16:47,Andrés,Almojábana,2,$2.500,datáfono,completada
+V-04203,28/11/2026,16:54,Andrés,PAN DE SAL,4,$500,datáfono,completada
+V-04204,2026-11-28,16:58,Andrés,Almojábana,2,"2,500.00",efectivo,completada
+V-04205,28/11/2026,16:59,Andrés, Pastel de pollo,2,4500,datáfono,completada
+V-04206,2026-11-28,17:02,Andrés,Pan de bono,1,"2,500.00",datáfono,completada
+V-04207,28/11/2026,17:10,Andrés,Almojábana,1,2500,efectivo,completada
+V-04208,28/11/2026,17:16,Andrés,Pan de bono,2,2500,datáfono,completada
+V-04209,2026-11-28,17:18,Andrés,Almojábana,3,$ 2500,efectivo,completada
+V-04210,28/11/2026,17:19,Andrés,Pan de bono,1,$2.500,efectivo,completada
+V-04211,28-nov-2026,17:42,Andrés,Pastel de pollo,3,4.500,efectivo,completada
+V-04212,2026-11-28,17:48,Andrés,Pastel de pollo,2,$ 4500,datáfono,completada
+V-04213,2026-11-28,17:51,Andrés,Pan de bono,1,$2.500,efectivo,completada
+V-04214,2026-11-28,17:55,Andrés,Croissant,1,4500,datáfono,completada
+V-04215,28-nov-2026,18:01,Andrés,Pastel de pollo,2,4500,efectivo,completada
+V-04216,2026-11-28,18:07,Andrés,pan de sal,10,500,efectivo,completada
+V-04217,28/11/2026,18:10,Andrés,Pan de bono,4,$2.500,datáfono,completada
+V-04218,2026-11-28,18:19,Andrés,Buñuelo,2,2.500,efectivo,completada
+V-04219,2026-11-28,18:26,Andrés,Pan de bono,4,2500,datáfono,completada
+V-04220,28/11/2026,18:36,Andrés,café con leche,2,$3.500,efectivo,completada
+V-04221,28/11/2026,18:38,Andrés,Pastel de pollo,2,"4.500,00",datáfono,completada
+V-04222,2026-11-28,18:38,Andrés,pan de bono,2,2500,datáfono,completada
+V-04223,28/11/2026,18:49,Andrés,Bunuelo,3,2500,datáfono,completada
+V-04224,28/11/2026,18:51,Andrés,Pastel de pollo,1,4.500,efectivo,completada
+V-04225,28/11/2026,18:51,Andrés,Almojábana,1,2500,efectivo,completada
+V-04226,28-nov-2026,18:56,Andrés,Pastel de pollo,1,$4.500,efectivo,completada
+V-04227,2026-11-28,18:59,Andrés,TINTO,1,"2,000.00",datáfono,completada
+V-04228,2026-11-28,19:03,Andrés,Buñuelo,3,2500,efectivo,completada
+V-04229,28/11/2026,19:04,Andrés,Croissant,2,4500,efectivo,completada
+V-04230,28/11/2026,19:09,Andrés,Café con leche,1,3500,efectivo,completada
+V-04231,2026-11-28,19:17,Andrés,Pan de bono,2,"2.500,00",efectivo,completada
+V-04232,2026-11-28,19:24,Andrés,Croissant,1,4.500,efectivo,completada
+V-04233,2026-11-28,19:27,Andrés,Pastel de pollo,1,"4,500.00",efectivo,completada
+V-04234,28/11/2026,19:31,Andrés,Café con leche,1,3.500,efectivo,completada
+V-04235,2026-11-28,19:31,Andrés,PASTEL DE POLLO,2,$4.500,datáfono,completada
+V-04236,28-nov-2026,19:31,Andrés,Café con leche,2,3500,efectivo,completada
+V-04237,28/11/2026,19:34,Andrés,tinto,3,2.000,efectivo,completada
+V-04238,28/11/2026,19:41,Andrés,TINTO,1,"2,000.00",efectivo,completada
+V-04239,28/11/2026,19:48,Andrés,Café con leche,3,3.500,efectivo,completada
+V-04240,2026-11-28,20:11,Andrés,Pastel de pollo,2,4500,,completada
+V-04241,2026-11-28,20:11,Andrés,Café con leche,3,"3.500,00",datáfono,completada
+V-04242,28/11/2026,20:16,Andrés,TINTO,1,2.000,datáfono,completada
+V-04243,28/11/2026,20:18,Andrés,ALMOJABANA,2,$2.500,efectivo,completada
+V-04244,28/11/2026,20:21,Andrés,Pan de bono ,4,2500,datáfono,completada
+V-04245,2026-11-28,20:21,Andrés,Café con leche,2,3500,efectivo,completada
+V-04246,2026-11-28,20:25,Andrés,Pan de bono,4,$2.500,efectivo,completada
+V-04247,2026-11-28,20:30,Andrés,Croissant,1,4500,datáfono,completada
+V-04248,2026-11-28,20:42,Andrés,Porcion de torta,1,$7.000,efectivo,completada
+V-04249,28/11/2026,20:45,Andrés,TINTO,1,$ 2000,datáfono,completada
+V-04250,2026-11-28,20:47,Andrés,Pan de bono,1,2500,,completada
+V-04251,2026-11-28,20:48,Andrés,Almojábana,2,2500,efectivo,completada
+V-04252,2026-11-28,20:55,Andrés,Torta entera,1,45000,efectivo,completada
+V-04253,29-nov-2026,06:06,Camilo,Pan de bono,6,$2.500,efectivo,completada
+V-04254,29/11/2026,06:09,Camilo,pan de sal,10,$ 500,efectivo,completada
+V-04255,2026-11-29,06:18,Camilo,tinto,2,2000,efectivo,completada
+V-04256,29/11/2026,06:22,Camilo,Café con leche,2,$3.500,datáfono,completada
+V-04257,2026-11-29,06:26,Camilo,Pan de sal,2,500,,completada
+V-04258,2026-11-29,06:38,Camilo,Pan de bono,6,$2.500,efectivo,completada
+V-04259,2026-11-29,06:45,Camilo,Pan de bono,2,$2.500,efectivo,completada
+V-04260,2026-11-29,06:51,Camilo,Almojábana,3,2500,efectivo,completada
+V-04261,2026-11-29,06:57,Camilo,Tinto,1,2000,efectivo,completada
+V-04262,29/11/2026,07:06,Camilo,Pastel de pollo,2,4500,datáfono,completada
+V-04263,2026-11-29,07:08,Camilo,Pan de bono,6,2500,efectivo,completada
+V-04264,29/11/2026,07:16,Camilo,Pan de bono,2,$2.500,efectivo,completada
+V-04265,2026-11-29,07:19,Camilo,Pan de bono,4,2500,efectivo,completada
+V-04266,2026-11-29,07:21,Camilo,Pan de bono,3,2.500,efectivo,completada
+V-04267,29-nov-2026,07:24,Camilo,Tinto,3,2000,efectivo,completada
+V-04268,2026-11-29,07:30,Camilo,Arepa de choclo,1,5000,efectivo,completada
+V-04269,29/11/2026,07:33,Camilo,PORCIÓN DE TORTA,1,7.000,efectivo,completada
+V-04270,29/11/2026,07:39,Camilo,Café con leche,1,3500,datáfono,completada
+V-04271,2026-11-29,07:40,Camilo,Pan de bono,2,2500,efectivo,completada
+V-04272,2026-11-29,07:41,Camilo,Café con leche,1,3500,datáfono,completada
+V-04273,2026-11-29,07:45,Camilo,Pan alinado,4,1500,efectivo,completada
+V-04274,2026-11-29,07:49,Camilo,croissant,1,"4.500,00",efectivo,completada
+V-04275,2026-11-29,07:51,Camilo,Pan alinado,2,$ 1500,datáfono,completada
+V-04276,2026-11-29,07:53,Camilo, Buñuelo,3,$2.500,efectivo,completada
+V-04277,29-nov-2026,07:55,Camilo,Porción de torta,1,7000,efectivo,completada
+V-04278,2026-11-29,07:56,Camilo,Buñuelo,2,2500,datáfono,completada
+V-04279,2026-11-29,08:02,Camilo,AREPA DE CHOCLO,2,5000,efectivo,completada
+V-04280,29/11/2026,08:05,Camilo,Pan de bono,6,"2,500.00",efectivo,completada
+V-04281,2026-11-29,08:12,Camilo,Tinto ,3,2000,efectivo,completada
+V-04282,2026-11-29,08:21,Camilo,Café con leche,1,$3.500,datáfono,completada
+V-04283,2026-11-29,08:41,Camilo,pan de sal,6,500,efectivo,completada
+V-04284,2026-11-29,08:48,Camilo,Pan de bono,4,"2,500.00",datáfono,completada
+V-04285,2026-11-29,08:56,Camilo,Pan de sal,10,500,efectivo,completada
+V-04286,2026-11-29,09:05,Camilo,Pan aliñado,1,1500,efectivo,completada
+V-04287,29/11/2026,09:09,Camilo,Pan de bono,2,2500,datáfono,completada
+V-04288,2026-11-29,09:23,Camilo,Tinto,3,$2.000,datáfono,completada
+V-04289,2026-11-29,09:38,Camilo,Café con leche,2,3.500,efectivo,completada
+V-04290,2026-11-29,09:42,Camilo,Almojábana,2,2.500,datáfono,completada
+V-04291,2026-11-29,09:43,Camilo,pan de bono,2,2.500,datáfono,completada
+V-04292,29/11/2026,09:47,Camilo,Pastel de pollo,2,"4.500,00",efectivo,completada
+V-04293,2026-11-29,09:50,Camilo,Croissant,2,4.500,efectivo,completada
+V-04294,29/11/2026,10:12,Camilo,Pan de sal,10,500,efectivo,completada
+V-04295,29/11/2026,10:14,Camilo,Porción de torta,1,7000,efectivo,completada
+V-04296,29/11/2026,10:28,Camilo,Buñuelo,1,2.500,efectivo,completada
+V-04297,2026-11-29,10:45,Camilo,Croissant,3,4.500,efectivo,completada
+V-04298,2026-11-29,10:53,Camilo,BUÑUELO,1,2500,datáfono,completada
+V-04299,29/11/2026,10:55,Camilo,Pan de bono,2,2500,efectivo,completada
+V-04300,2026-11-29,10:55,Camilo,Croissant,3,$ 4500,efectivo,completada
+V-04301,29/11/2026,11:02,Camilo,Pan de bono,3,2500,datáfono,completada
+V-04302,29/11/2026,11:13,Camilo,Pan de bono ,3,2.500,efectivo,completada
+V-04303,29/11/2026,11:16,Camilo,Pan de sal,10,500,efectivo,completada
+V-04304,2026-11-29,11:24,Camilo,Café con leche,3,$3.500,datáfono,completada
+V-04305,2026-11-29,11:31,Camilo,Almojábana ,2,2500,datáfono,completada
+V-04306,29/11/2026,11:31,Camilo,Pastel de pollo,3,4500,datáfono,completada
+V-04307,2026-11-29,11:40,Camilo,PASTEL DE POLLO,2,4.500,datáfono,completada
+V-04308,2026-11-29,11:44,Camilo,PAN DE BONO,1,2500,efectivo,completada
+V-04309,2026-11-29,11:51,Camilo,Croissant,1,4500,efectivo,completada
+V-04310,2026-11-29,11:55,Camilo,Tinto,1,2000,datáfono,completada
+V-04311,2026-11-29,11:58,Camilo,Pan aliñado,3,1.500,efectivo,completada
+V-04312,29/11/2026,12:00,Camilo,Tinto,2,$2.000,efectivo,completada
+V-04313,2026-11-29,12:01,Camilo,Pan de sal ,10,500,efectivo,completada
+V-04314,29/11/2026,12:02,Camilo,Pan de bono,2,2500,efectivo,completada
+V-04315,29/11/2026,12:05,Camilo,Tinto,1,2.000,efectivo,completada
+V-04316,29-nov-2026,12:06,Camilo,Almojábana,2,2.500,datáfono,completada
+V-04317,29/11/2026,12:20,Camilo,Pan de sal,6,$ 500,efectivo,completada
+V-04318,2026-11-29,12:22,Camilo,Pandebono,4,2500,datáfono,completada
+V-04319,2026-11-29,12:32,Camilo,Buñuelo,2,$2.500,efectivo,completada
+V-04320,29/11/2026,12:32,Camilo,Pastel de pollo,2,$4.500,datáfono,completada
+V-04321,29/11/2026,12:38,Camilo,PAN DE SAL,6,500.00,datáfono,completada
+V-04322,29-nov-2026,12:41,Camilo,Buñuelo,2,2500,efectivo,completada
+V-04323,2026-11-29,12:45,Camilo,Pan de bono ,3,$2.500,efectivo,completada
+V-04324,2026-11-29,12:56,Camilo,Pastel de pollo,1,4.500,efectivo,completada
+V-04325,2026-11-29,12:56,Camilo,Pastel de pollo,1,4500,efectivo,completada
+V-04326,2026-11-29,13:05,Camilo,Buñuelo,1,2500,efectivo,completada
+V-04327,2026-11-29,13:09,Camilo,Pan de bono,4,$2.500,datáfono,completada
+V-04328,29/11/2026,13:10,Camilo,Pan de sal ,4,500,efectivo,completada
+V-04329,29/11/2026,13:14,Camilo,Pastel de pollo,1,4500,efectivo,completada
+V-04330,29/11/2026,13:15,Camilo,PORCIÓN DE TORTA,1,7000,efectivo,completada
+V-04331,2026-11-29,13:23,Camilo,Pastel de pollo,1,4500,efectivo,completada
+V-04332,29/11/2026,13:27,Camilo,PASTEL DE POLLO,1,4500,datáfono,completada
+V-04333,2026-11-29,13:28,Camilo,tinto,2,$2.000,efectivo,completada
+V-04334,29-nov-2026,13:29,Camilo,Porción de torta,1,7000,datáfono,completada
+V-04335,29/11/2026,14:00,Camilo,Tinto,3,$2.000,efectivo,completada
+V-04336,29/11/2026,14:02,Camilo,Pan de sal,5,500,datáfono,completada
+V-04337,2026-11-29,14:03,Camilo,Pan de sal,6,500,datáfono,completada
+V-04338,29/11/2026,14:11,Camilo,Arepa de choclo,2,$ 5000,efectivo,completada
+V-04339,2026-11-29,14:15,Camilo, Pastel de pollo,1,$4.500,efectivo,completada
+V-04340,29/11/2026,14:20,Camilo,Porción de torta,1,7000,efectivo,completada
+V-04341,2026-11-29,14:41,Camilo,Tinto,3,2000,efectivo,completada
+V-04342,29/11/2026,14:47,Camilo,Café con leche,1,"3.500,00",datáfono,completada
+V-04343,29/11/2026,14:47,Camilo,Croissant,2,4.500,datáfono,completada
+V-04344,2026-11-29,14:48,Camilo,Almojábana,3,2500,efectivo,completada
+V-04345,2026-11-29,14:52,Camilo,Pan de sal ,5,500,efectivo,completada
+V-04346,29/11/2026,14:57,Camilo,Tinto,1,"2.000,00",efectivo,completada
+V-04347,2026-11-29,14:59,Camilo,Almojábana,3,$2.500,datáfono,completada
+V-04348,29-nov-2026,15:12,Camilo,PAN DE BONO,1,2.500,efectivo,completada
+V-04349,29/11/2026,15:30,Camilo, Buñuelo,1,2.500,efectivo,completada
+V-04350,2026-11-29,15:37,Camilo,Croissant,3,4.500,datáfono,completada
+V-04351,29/11/2026,15:44,Camilo,PAN DE BONO,1,2.500,efectivo,completada
+V-04352,2026-11-29,15:54,Camilo,Pan alinado,2,$1.500,datáfono,completada
+V-04353,2026-11-29,16:02,Camilo,pan de bono,4,2500,efectivo,completada
+V-04354,2026-11-29,16:10,Camilo,Almojabana,2,2.500,datáfono,completada
+V-04355,29/11/2026,16:12,Camilo,Café con leche,1,3500,efectivo,completada
+V-04356,29-nov-2026,16:19,Camilo,Pan de bono,2,$2.500,efectivo,completada
+V-04357,2026-11-29,16:22,Camilo,Pastel de pollo,3,4500,datáfono,completada
+V-04358,2026-11-29,16:27,Camilo,Pan de sal,6,500,datáfono,completada
+V-04359,29/11/2026,16:33,Camilo,Porción de torta,2,$7.000,datáfono,completada
+V-04360,29/11/2026,16:33,Camilo,Pan de sal,2,500,efectivo,completada
+V-04361,2026-11-29,16:38,Camilo,Pastel de pollo,3,4.500,datáfono,completada
+V-04362,2026-11-29,16:38,Camilo,Buñuelo,2,2500,,completada
+V-04363,29/11/2026,16:46,Camilo,Almojábana,2,2500,efectivo,completada
+V-04364,2026-11-29,17:07,Camilo,Almojábana,1,$ 2500,efectivo,completada
+V-04365,2026-11-29,17:07,Camilo,Café con leche,2,3500,datáfono,completada
+V-04366,2026-11-29,17:19,Camilo,café con leche,3,3.500,efectivo,completada
+V-04367,29/11/2026,17:27,Camilo,PASTEL DE POLLO,2,4500,efectivo,completada
+V-04368,2026-11-29,17:28,Camilo,café con leche,2,3.500,efectivo,completada
+V-04369,2026-11-29,17:34,Camilo, Buñuelo,4,2.500,efectivo,completada
+V-04370,29/11/2026,17:35,Camilo,Croissant,3,"4,500.00",efectivo,completada
+V-04371,29/11/2026,17:39,Camilo,Pan de sal,8,"500,00",datáfono,completada
+V-04372,2026-11-29,17:40,Camilo,Pan de sal,10,500,efectivo,completada
+V-04373,29/11/2026,17:55,Camilo,Almojábana,2,$2.500,efectivo,completada
+V-04374,2026-11-29,17:56,Camilo,Tinto,1,2000,datáfono,completada
+V-04375,29/11/2026,18:00,Camilo,Torta entera,1,45000,efectivo,completada
+V-04376,29/11/2026,18:02,Camilo,Pan de sal,6,500,efectivo,completada
+V-04377,29/11/2026,18:03,Camilo,Buñuelo,3,$ 2500,efectivo,completada
+V-04378,29/11/2026,18:11,Camilo,Pan de bono,2,$2.500,efectivo,completada
+V-04379,2026-11-29,18:23,Camilo,Tinto ,3,$2.000,efectivo,completada
+V-04380,2026-11-29,18:32,Camilo,Buñuelo,2,"2,500.00",datáfono,completada
+V-04381,2026-11-29,18:34,Camilo,Pan de bono ,2,2500,efectivo,completada
+V-04382,29/11/2026,18:35,Camilo,Porción de torta,2,7000,efectivo,completada
+V-04383,29/11/2026,18:47,Camilo,Pan de sal,2,500,efectivo,completada
+V-04384,2026-11-29,19:03,Camilo,Pan de bono,3,$2.500,efectivo,completada
+V-04385,2026-11-29,19:17,Camilo,Almojábana,3,"2.500,00",efectivo,completada
+V-04386,2026-11-29,19:18,Camilo,Pan de sal,6,500,efectivo,completada
+V-04387,29/11/2026,19:35,Camilo,Tinto,3,2000,datáfono,completada
+V-04388,29/11/2026,19:37,Camilo,café con leche,1,3500,efectivo,completada
+V-04389,29-nov-2026,19:55,Camilo,Café con leche,2,3500,datáfono,completada
+V-04390,2026-11-29,19:57,Camilo,Tinto,3,2.000,datáfono,completada
+V-04391,2026-11-29,20:00,Camilo,Pastel de pollo,2,4500,efectivo,completada
+V-04392,2026-11-29,20:07,Camilo,Croissant,3,4500,efectivo,completada
+V-04393,29/11/2026,20:08,Camilo,Croissant,1,4500,efectivo,completada
+V-04394,29/11/2026,20:09,Camilo,Buñuelo,1,2500,datáfono,completada
+V-04395,29-nov-2026,20:11,Camilo,Buñuelo,2,$ 2500,efectivo,completada
+V-04396,2026-11-29,20:17,Camilo,pan de bono,1,$2.500,efectivo,completada
+V-04397,2026-11-29,20:17,Camilo,Pastel de pollo,1,"4,500.00",datáfono,completada
+V-04398,2026-11-29,20:24,Camilo,Pan de bono,1,2.500,datáfono,completada
+V-04399,2026-11-29,20:32,Camilo,CAFÉ CON LECHE,1,"3,500.00",datáfono,completada
+V-04400,2026-11-29,20:38,Camilo,Pastel de pollo,1,4.500,,completada
+V-04401,2026-11-29,20:40,Camilo,Croissant,1,4500,efectivo,completada
+V-04402,2026-11-29,20:41,Camilo,Pandebono,3,"2.500,00",datáfono,completada
+V-04403,29/11/2026,20:45,Camilo,Pastel de pollo,1,4500,efectivo,completada
+V-04404,29/11/2026,20:45,Camilo,Pan de bono,1,2500,efectivo,completada
+V-04405,2026-11-29,20:51,Camilo,pan de bono,3,2.500,efectivo,completada
+V-04406,2026-11-29,20:51,Camilo,PAN ALIÑADO,3,$1.500,efectivo,completada
+V-04407,29/11/2026,20:59,Camilo,Pan aliñado,3,1.500,datáfono,completada
+V-04408,2026-11-30,06:02,Paula,Almojábana,3,2.500,datáfono,completada
+V-04409,2026-11-30,06:02,Paula,Pan de sal,4,500,datáfono,completada
+V-04410,30/11/2026,06:05,Paula,pastel de pollo,1,4500,datáfono,completada
+V-04411,2026-11-30,06:15,Paula,Café con leche,3,$3.500,efectivo,completada
+V-04412,30-nov-2026,06:17,Paula,TINTO,3,2000,datáfono,completada
+V-04413,30/11/2026,06:36,Paula,Café con leche,1,3.500,efectivo,completada
+V-04414,30/11/2026,06:39,Paula,Pan de bono ,3,2500,datáfono,completada
+V-04415,30/11/2026,06:39,Paula,Pan de bono,2,2500,datáfono,completada
+V-04416,2026-11-30,06:44,Paula,Almojábana,2,"2.500,00",efectivo,completada
+V-04417,30/11/2026,06:46,Paula,Pan de sal ,6,500,efectivo,completada
+V-04418,30/11/2026,06:51,Paula,Croissant,1,4500,efectivo,completada
+V-04419,30/11/2026,06:55,Paula,Croissant,1,$ 4500,datáfono,completada
+V-04420,30/11/2026,06:56,Paula,Buñuelo,3,2500,efectivo,completada
+V-04421,30/11/2026,06:57,Paula,Pastel de pollo,1,4500,datáfono,completada
+V-04422,30-nov-2026,07:07,Paula,Buñuelo,2,2500,datáfono,completada
+V-04423,2026-11-30,07:10,Paula,pan de sal,8,500,efectivo,completada
+V-04424,2026-11-30,07:10,Paula,Pastel de pollo,2,$4.500,efectivo,completada
+V-04425,2026-11-30,07:17,Paula,Pan de bono,1,2.500,datáfono,completada
+V-04426,30/11/2026,07:33,Paula,Croissant,2,"4,500.00",efectivo,completada
+V-04427,2026-11-30,07:34,Paula,Porción de torta,2,$7.000,efectivo,completada
+V-04428,2026-11-30,07:45,Paula,Pan de sal,5,$ 500,datáfono,completada
+V-04429,30/11/2026,07:47,Paula,pastel de pollo,2,"4,500.00",efectivo,completada
+V-04430,2026-11-30,07:54,Paula,Pan aliñado,2,1.500,efectivo,completada
+V-04431,30/11/2026,07:57,Paula,pastel de pollo,1,4.500,datáfono,completada
+V-04432,30/11/2026,07:59,Paula,Pan aliñado,4,$ 1500,datáfono,completada
+V-04433,2026-11-30,08:05,Paula,Pan de bono,6,2.500,efectivo,completada
+V-04434,2026-11-30,08:10,Paula,Pan de bono,2,2500,datáfono,completada
+V-04435,2026-11-30,08:23,Paula, Pastel de pollo,1,"4.500,00",efectivo,completada
+V-04436,2026-11-30,08:24,Paula,Pan de bono,4,"2.500,00",datáfono,completada
+V-04437,30/11/2026,08:32,Paula,Porcion de torta,1,7000,datáfono,completada
+V-04438,2026-11-30,08:32,Paula,Pastel de pollo,2,$4.500,datáfono,completada
+V-04439,30/11/2026,08:33,Paula,Café con leche,3,"3.500,00",efectivo,completada
+V-04440,2026-11-30,08:49,Paula,Tinto,3,2000,datáfono,completada
+V-04441,2026-11-30,08:54,Paula,Pastel de pollo,3,4500,efectivo,completada
+V-04442,2026-11-30,09:09,Paula,Café con leche,2,3.500,efectivo,completada
+V-04443,2026-11-30,09:16,Paula,PORCIÓN DE TORTA,1,$ 7000,efectivo,completada
+V-04444,30/11/2026,09:23,Paula,tinto,1,$2.000,datáfono,completada
+V-04445,30/11/2026,09:30,Paula,TINTO,1,$2.000,datáfono,completada
+V-04446,2026-11-30,09:35,Paula,BUÑUELO,3,$ 2500,datáfono,completada
+V-04447,2026-11-30,09:54,Paula,pan de bono,2,2500,efectivo,completada
+V-04448,2026-11-30,09:57,Paula,Torta Entera,1,$45.000,efectivo,completada
+V-04449,2026-11-30,09:58,Paula,Pan de sal,6,500,efectivo,completada
+V-04450,2026-11-30,10:15,Paula,tinto,2,$2.000,datáfono,completada
+V-04451,2026-11-30,10:18,Paula,Pastel de pollo,1,4.500,datáfono,completada
+V-04452,2026-11-30,10:24,Paula,Pastel de pollo,2,4500,datáfono,completada
+V-04453,30/11/2026,10:24,Paula,Croissant,1,$ 4500,efectivo,completada
+V-04454,2026-11-30,10:35,Paula,Pan de bono,6,$2.500,efectivo,completada
+V-04455,30/11/2026,10:44,Paula,Pan de sal,6,$500,efectivo,completada
+V-04456,30/11/2026,10:44,Paula,Pan de bono,2,2500,datáfono,completada
+V-04457,2026-11-30,10:51,Paula,Almojábana,3,2500,efectivo,completada
+V-04458,2026-11-30,10:53,Paula,Buñuelo,1,2500,datáfono,completada
+V-04459,2026-11-30,10:54,Paula,Pan de sal ,4,500,efectivo,completada
+V-04460,2026-11-30,11:04,Paula,Pan de bono,1,2500,efectivo,completada
+V-04461,2026-11-30,11:06,Paula,PAN DE SAL,2,500,efectivo,completada
+V-04462,2026-11-30,11:31,Paula,Buñuelo,3,2500,efectivo,completada
+V-04463,30-nov-2026,11:34,Paula,Porción de torta,1,7000,datáfono,completada
+V-04464,2026-11-30,11:42,Paula,Pan de sal,4,500,datáfono,completada
+V-04465,2026-11-30,11:46,Paula,Café con leche,3,$3.500,efectivo,completada
+V-04466,30/11/2026,12:03,Paula,Buñuelo,2,2500,efectivo,completada
+V-04467,30/11/2026,12:06,Paula,buñuelo,2,2500,datáfono,completada
+V-04468,2026-11-30,12:07,Paula,Pan de bono,4,2.500,efectivo,completada
+V-04469,2026-11-30,12:07,Paula,TINTO,1,2000,efectivo,completada
+V-04470,2026-11-30,12:13,Paula,Porción de torta,2,7000,datáfono,completada
+V-04471,30-nov-2026,12:20,Paula,Almojábana ,2,$2.500,efectivo,completada
+V-04472,30/11/2026,12:31,Paula,Almojábana,2,2500,datáfono,completada
+V-04473,30/11/2026,12:39,Paula,PAN DE BONO,2,2500,efectivo,completada
+V-04474,2026-11-30,12:39,Paula,Croissant,1,4.500,efectivo,completada
+V-04475,2026-11-30,12:58,Paula,Croissant,2,$4.500,efectivo,completada
+V-04476,30/11/2026,12:59,Paula,PAN DE SAL,10,500,datáfono,completada
+V-04477,2026-11-30,13:14,Paula,Pastel de pollo,2,$4.500,efectivo,completada
+V-04478,30-nov-2026,13:27,Paula,Pan de bono,3,2500,efectivo,completada
+V-04479,30/11/2026,13:34,Paula,Arepa de choclo,2,$5.000,datáfono,completada
+V-04480,2026-11-30,13:40,Paula,Pan aliñado,4,"1,500.00",efectivo,completada
+V-04481,30/11/2026,13:48,Paula,Buñuelo,4,$ 2500,datáfono,completada
+V-04482,30/11/2026,13:48,Paula,Pastel de pollo,1,4500,datáfono,completada
+V-04483,2026-11-30,13:55,Paula,buñuelo,1,2500,efectivo,completada
+V-04484,2026-11-30,14:01,Andrés,Pan de bono ,2,2.500,efectivo,completada
+V-04485,30/11/2026,14:15,Andrés,Buñuelo,4,2500,datáfono,completada
+V-04486,2026-11-30,14:33,Andrés,Arepa de choclo,1,$5.000,efectivo,completada
+V-04487,30/11/2026,14:34,Andrés,CAFÉ CON LECHE,1,3500,efectivo,completada
+V-04488,2026-11-30,14:51,Andrés,Café con leche,2,3500,efectivo,completada
+V-04489,30/11/2026,14:53,Andrés,PAN DE BONO,1,2500,efectivo,completada
+V-04490,30/11/2026,15:00,Andrés,Croissant,1,4500,datáfono,completada
+V-04491,2026-11-30,15:12,Andrés,Pan de sal,2,500,datáfono,completada
+V-04492,2026-11-30,15:20,Andrés,Pan de bono,3,"2,500.00",efectivo,completada
+V-04493,2026-11-30,15:30,Andrés,Pan aliñado,1,$ 1500,efectivo,completada
+V-04494,2026-11-30,15:35,Andrés,Buñuelo,2,$2.500,datáfono,completada
+V-04495,2026-11-30,15:39,Andrés,Porcion de torta,1,7000,efectivo,completada
+V-04496,30-nov-2026,15:39,Andrés,Pan de bono,6,2500,efectivo,completada
+V-04497,2026-11-30,15:40,Andrés,Pastel de pollo,3,4500,,completada
+V-04498,2026-11-30,15:40,Andrés,Pan de bono,3,$2.500,datáfono,completada
+V-04499,2026-11-30,15:41,Andrés,Porción de torta,1,7000,efectivo,completada
+V-04500,30/11/2026,15:48,Andrés,tinto,1,2000,efectivo,completada
+V-04501,30-nov-2026,15:59,Andrés,PAN DE BONO,6,"2.500,00",datáfono,completada
+V-04502,2026-11-30,16:05,Andrés,PAN DE SAL,4,500.00,efectivo,completada
+V-04503,2026-11-30,16:17,Andrés,CAFÉ CON LECHE,1,3500,efectivo,completada
+V-04504,2026-11-30,16:34,Andrés,Croissant,2,"4.500,00",efectivo,completada
+V-04505,2026-11-30,16:35,Andrés,Pan aliñado,1,$1.500,datáfono,completada
+V-04506,30/11/2026,16:37,Andrés,Porción de torta,1,$7.000,efectivo,completada
+V-04507,2026-11-30,16:40,Andrés,Croissant ,2,4500,efectivo,completada
+V-04508,2026-11-30,16:48,Andrés,Arepa de choclo,2,5.000,efectivo,completada
+V-04509,30/11/2026,16:49,Andrés,TINTO,3,2000,datáfono,completada
+V-04510,2026-11-30,17:02,Andrés,Pan de bono,3,2.500,efectivo,completada
+V-04511,2026-11-30,17:08,Andrés,Arepa de choclo,1,$ 5000,datáfono,completada
+V-04512,30/11/2026,17:23,Andrés,Croissant,3,4500,efectivo,completada
+V-04513,2026-11-30,17:31,Andrés,Pan de sal,6,500,datáfono,completada
+V-04514,2026-11-30,17:37,Andrés,Pan aliñado,4,1500,efectivo,completada
+V-04515,30-nov-2026,17:48,Andrés,Buñuelo,4,2500,datáfono,completada
+V-04516,30/11/2026,17:49,Andrés, Pastel de pollo,3,4500,datáfono,completada
+V-04517,2026-11-30,17:51,Andrés,Almojábana,1,2500,efectivo,completada
+V-04518,2026-11-30,17:57,Andrés,buñuelo,4,2500,efectivo,completada
+V-04519,30-nov-2026,18:00,Andrés,Pan de sal,5,500.00,efectivo,completada
+V-04520,2026-11-30,18:01,Andrés,Café c/leche,2,3500,efectivo,completada
+V-04521,2026-11-30,18:11,Andrés,Tinto ,1,2000,efectivo,completada
+V-04522,30/11/2026,18:19,Andrés,Croissant,1,$ 4500,datáfono,completada
+V-04523,30/11/2026,18:36,Andrés,Tinto,2,2000,datáfono,completada
+V-04524,30/11/2026,18:40,Andrés,Pan de sal,2,500,efectivo,completada
+V-04525,2026-11-30,18:41,Andrés,Croissant,3,$4.500,efectivo,completada
+V-04526,2026-11-30,19:07,Andrés,Croissant,2,$4.500,datáfono,completada
+V-04527,2026-11-30,19:13,Andrés,Croissant,2,$ 4500,datáfono,completada
+V-04528,30/11/2026,19:25,Andrés,Pan de bono ,2,2500,datáfono,completada
+V-04529,30/11/2026,19:29,Andrés,Café con leche,3,3500,datáfono,completada
+V-04530,30/11/2026,19:44,Andrés,Pan de bono,6,$2.500,datáfono,completada
+V-04531,30/11/2026,19:47,Andrés,Pastel de pollo,1,4.500,efectivo,completada
+V-04532,2026-11-30,19:52,Andrés,Buñuelo,3,$2.500,efectivo,completada
+V-04533,30/11/2026,19:53,Andrés,Pan aliñado,4,1500,datáfono,completada
+V-04534,30/11/2026,19:57,Andrés,PAN DE BONO,4,2500,efectivo,completada
+V-04535,30-nov-2026,20:09,Andrés,Torta Entera,1,$45.000,efectivo,completada
+V-04536,2026-11-30,20:10,Andrés,Tinto,2,$2.000,efectivo,completada
+V-04537,30/11/2026,20:30,Andrés,Croissant,3,$4.500,datáfono,completada
+V-04538,2026-11-30,20:30,Andrés,Almojábana,1,2500,datáfono,completada
+V-04539,2026-11-30,20:36,Andrés,Café con leche,3,3.500,efectivo,completada
+V-04540,30/11/2026,20:36,Andrés,TINTO,1,$2.000,datáfono,completada
+V-04541,30/11/2026,20:37,Andrés,PASTEL DE POLLO,1,$4.500,efectivo,completada
+V-04542,30/11/2026,20:42,Andrés,Pan de bono,1,$2.500,efectivo,completada
+V-04543,2026-11-30,20:48,Andrés,Buñuelo,4,2500,datáfono,completada
+V-04544,2026-11-30,20:50,Andrés,Croissant,1,4500,efectivo,completada
+V-04545,2026-12-01,06:02,Paula,Tinto,1,2000,datáfono,completada
+V-04546,01/12/2026,06:03,Paula,Porción de torta,1,7000,datáfono,completada
+V-04547,2026-12-01,06:26,Paula,tinto,1,$ 2000,datáfono,completada
+V-04548,2026-12-01,06:44,Paula,Almojábana,2,$2.500,datáfono,completada
+V-04549,2026-12-01,06:51,Paula,Café con leche,2,3.500,efectivo,completada
+V-04550,01/12/2026,06:53,Paula,croissant,3,$ 4500,efectivo,completada
+V-04551,2026-12-01,06:54,Paula,Pan de sal,10,500,efectivo,completada
+V-04552,01/12/2026,06:58,Paula,pastel de pollo,1,$ 4500,efectivo,completada
+V-04553,2026-12-01,07:10,Paula,Pan aliñado,4,1500,datáfono,completada
+V-04554,2026-12-01,07:22,Paula,Café con leche,1,$3.500,efectivo,completada
+V-04555,01/12/2026,07:33,Paula,Arepa de choclo,2,$5.000,efectivo,completada
+V-04556,01/12/2026,07:33,Paula,Arepa de choclo,2,5000,efectivo,completada
+V-04557,2026-12-01,07:33,Paula,Pan de bono,4,2.500,datáfono,completada
+V-04558,2026-12-01,07:42,Paula,Pan de sal,10,500,datáfono,completada
+V-04559,2026-12-01,07:47,Paula,Croissant,1,4500,,completada
+V-04560,2026-12-01,07:52,Paula,Buñuelo,1,$2.500,datáfono,completada
+V-04561,2026-12-01,08:07,Paula,Pandebono,3,2500,efectivo,completada
+V-04562,01/12/2026,08:09,Paula,Pan aliñado,3,1500,efectivo,completada
+V-04563,01/12/2026,08:15,Paula,PAN DE SAL,2,500,efectivo,completada
+V-04564,2026-12-01,08:19,Paula,Café con leche,1,3500,efectivo,completada
+V-04565,01/12/2026,08:24,Paula,torta entera,1,45.000,datáfono,completada
+V-04566,01/12/2026,08:28,Paula,Tinto ,2,2000,efectivo,completada
+V-04567,01/12/2026,08:34,Paula,pan de sal,10,500,datáfono,completada
+V-04568,2026-12-01,08:44,Paula,Café con leche,1,3500,efectivo,completada
+V-04569,2026-12-01,08:53,Paula,Pan de sal,8,500,efectivo,completada
+V-04570,2026-12-01,08:53,Paula,Croissant,3,4500,efectivo,completada
+V-04571,01/12/2026,08:54,Paula,Pan de sal,4,500,efectivo,completada
+V-04572,2026-12-01,09:04,Paula,Pan de sal,4,500,efectivo,completada
+V-04573,01/12/2026,09:17,Paula,Pan de bono,2,2500,efectivo,completada
+V-04574,01/12/2026,09:17,Paula,almojábana,1,$2.500,efectivo,completada
+V-04575,01/12/2026,09:18,Paula,Pan aliñado,1,1.500,datáfono,completada
+V-04576,01/12/2026,09:25,Paula,Arepa de choclo,2,5000,efectivo,completada
+V-04577,01/12/2026,09:32,Paula,Pastel de pollo,2,4500,efectivo,completada
+V-04578,2026-12-01,09:47,Paula,Pan de bono,1,"2,500.00",datáfono,completada
+V-04579,2026-12-01,09:48,Paula,Tinto,1,2000,efectivo,completada
+V-04580,2026-12-01,09:58,Paula,Pastel de pollo,1,$4.500,efectivo,completada
+V-04581,01/12/2026,10:03,Paula,Café con leche,3,$3.500,efectivo,completada
+V-04582,2026-12-01,10:22,Paula,Café con leche,3,3.500,efectivo,completada
+V-04583,01/12/2026,10:29,Paula,Tinto,1,$2.000,,completada
+V-04584,2026-12-01,10:30,Paula,Porción de torta,2,$7.000,efectivo,completada
+V-04585,2026-12-01,10:33,Paula,Pan de bono,1,2.500,datáfono,completada
+V-04586,2026-12-01,10:45,Paula,Pandebono,1,$2.500,efectivo,completada
+V-04587,01/12/2026,10:49,Paula,Arepa de choclo,1,"5,000.00",datáfono,completada
+V-04588,01/12/2026,10:54,Paula,Pastel de pollo,1,4500,efectivo,completada
+V-04589,2026-12-01,11:03,Paula,Pan de bono,6,$2.500,datáfono,completada
+V-04590,01/12/2026,11:15,Paula,Pastel de pollo,1,4.500,efectivo,completada
+V-04591,01/12/2026,11:16,Paula,Pan d bono,3,2.500,efectivo,completada
+V-04592,2026-12-01,11:20,Paula,Buñuelo,2,"2,500.00",datáfono,completada
+V-04593,2026-12-01,11:27,Paula,Café con leche,3,$3.500,efectivo,completada
+V-04594,2026-12-01,11:35,Paula,Arepa de choclo,2,$5.000,datáfono,completada
+V-04595,2026-12-01,11:45,Paula,Almojábana,2,2500,efectivo,completada
+V-04596,01/12/2026,11:49,Paula,Tinto,1,"2,000.00",datáfono,completada
+V-04597,2026-12-01,11:52,Paula,Café con leche,3,3.500,efectivo,completada
+V-04598,2026-12-01,12:08,Paula,Café con leche,2,3500,efectivo,completada
+V-04599,01/12/2026,12:08,Paula,Pan de bono,4,"2,500.00",datáfono,completada
+V-04600,01/12/2026,12:09,Paula,AREPA DE CHOCLO,2,5000,efectivo,completada
+V-04601,2026-12-01,12:10,Paula,Tinto,2,2000,datáfono,completada
+V-04602,01/12/2026,12:10,Paula,Croissant,1,4500,efectivo,completada
+V-04603,2026-12-01,12:17,Paula,Café con leche,1,3500,datáfono,completada
+V-04604,01/12/2026,12:24,Paula,Porcion de torta,1,$7.000,efectivo,completada
+V-04605,01/12/2026,12:29,Paula,Pan alinado,1,$1.500,datáfono,completada
+V-04606,2026-12-01,12:32,Paula,Bunuelo,2,2500,efectivo,completada
+V-04607,2026-12-01,12:36,Paula,ALMOJABANA,2,"2.500,00",efectivo,completada
+V-04608,2026-12-01,12:39,Paula,Pan de bono,1,2.500,efectivo,completada
+V-04609,01/12/2026,12:42,Paula,Arepa de choclo,1,5.000,datáfono,completada
+V-04610,01/12/2026,12:45,Paula,Pastel de pollo,2,"4,500.00",efectivo,completada
+V-04611,01/12/2026,12:51,Paula,Pan de sal,6,$500,datáfono,completada
+V-04612,01/12/2026,12:56,Paula,Tinto,3,"2.000,00",efectivo,completada
+V-04613,01/12/2026,13:04,Paula,Almojábana,2,$2.500,datáfono,completada
+V-04614,2026-12-01,13:15,Paula,Pan de bono,4,"2.500,00",efectivo,completada
+V-04615,01/12/2026,13:24,Paula,Pastel de pollo,1,$4.500,efectivo,completada
+V-04616,2026-12-01,13:28,Paula,Pan de sal,4,500,efectivo,completada
+V-04617,01/12/2026,13:32,Paula,Pandebono,4,2500,efectivo,completada
+V-04618,01/12/2026,13:41,Paula,Arepa de choclo,1,5000,efectivo,completada
+Generado por CajaFácil 2.1 - página 1 de 1,,,,,,,,
